@@ -1,0 +1,197 @@
+{
+  "slug": "cricket-daily-digest-2026-11-29",
+  "title": "Cricket Daily Digest — Sunday, 29 November 2026 | Match Previews & Results",
+  "description": "Daily cricket digest: upcoming 12+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+  "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Sunday, 29 November 2026.",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "cricket daily digest",
+    "upcoming cricket matches",
+    "cricket results today"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "readingTime": 7,
+  "source": "Cricbuzz + BBC Sport",
+  "image": "/images/blog/cricket-news.jpg",
+  "imageAlt": "Cricket daily digest 2026-11-29 — match previews and results",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Your complete cricket briefing for Sunday, 29 November 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+    },
+    {
+      "type": "h2",
+      "text": "Upcoming Cricket Matches",
+      "id": "upcoming-matches"
+    },
+    {
+      "type": "p",
+      "text": "Fixtures scheduled in the coming days across international and league cricket:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Date (IST)",
+        "Match",
+        "Format",
+        "Venue",
+        "Series"
+      ],
+      "rows": [
+        [
+          "Sun, 29 Nov, 2026, 1:30 pm",
+          "Eastern Storm vs Northern Cape",
+          "ODI",
+          "Benoni",
+          "CSA Provincial One-Day Challenge Divisio"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 3:30 pm",
+          "Sri Lanka A vs Pakistan A",
+          "ODI",
+          "Doha",
+          "ACC Men's Asia Cup Rising Stars 2026"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 1:45 pm",
+          "Australia vs England",
+          "T20",
+          "Sydney",
+          "England tour of Australia, 2026"
+        ],
+        [
+          "Mon, 30 Nov, 2026, 1:00 pm",
+          "India A Women vs England A Women",
+          "T20",
+          "Pune",
+          "England A Women tour of India 2026"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 3:00 pm",
+          "Andhra Warriors vs Telangana Singhams",
+          "T20",
+          "Bengaluru",
+          "Indian Softball Cricket League 2026"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 3:30 pm",
+          "Abu Dhabi Knight Riders vs Sharjah Warriorz",
+          "T20",
+          "Abu Dhabi",
+          "International League T20 2026"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 5:00 pm",
+          "Chandigarh Royal Strikers vs Haryana Phoenix",
+          "T20",
+          "Bengaluru",
+          "Indian Softball Cricket League 2026"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 7:00 pm",
+          "UP Kings vs JK Northern Warriors",
+          "T20",
+          "Bengaluru",
+          "Indian Softball Cricket League 2026"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 8:00 pm",
+          "Desert Vipers vs Gulf Giants",
+          "T20",
+          "Dubai",
+          "International League T20 2026"
+        ],
+        [
+          "Sun, 29 Nov, 2026, 9:00 pm",
+          "Andaman Admirals vs Andhra Warriors",
+          "T20",
+          "Bengaluru",
+          "Indian Softball Cricket League 2026"
+        ],
+        [
+          "Mon, 30 Nov, 2026, 9:00 am",
+          "Rajasthan vs Punjab",
+          "T20",
+          "Nagpur",
+          "Syed Mushtaq Ali Trophy Elite 2026"
+        ],
+        [
+          "Mon, 30 Nov, 2026, 11:00 am",
+          "Kerala vs Vidarbha",
+          "T20",
+          "Nagpur",
+          "Syed Mushtaq Ali Trophy Elite 2026"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Latest Match Results — Who Won?",
+      "id": "latest-results"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Bangladesh A vs Pakistan A (2nd Semi-Final (B1 v A2), ODI): Pakistan A won by 5 wkts — BANA: 232/8 (49.6 ov) | PAKA: 233/5 (45.2 ov)",
+        "Ireland A vs Zimbabwe A (5th unofficial ODI, ODI): Zimbabwe A won by 5 wkts — IREA: 278/9 (49.6 ov) | ZIMA: 279/5 (44.1 ov)",
+        "Central Districts vs Northern Districts (4th Match, TEST): Northern Districts won by 5 wkts — CD: 194/10 (61.4 ov) & 115/10 (43.6 ov) | ND: 164/10 (71.2 ov) & 149/5 (46.1 ov)",
+        "India A vs Sri Lanka A (1st Semi-Final (A1 v B2), ODI): Sri Lanka A won by 8 wkts — INDA: 317/8 (49.6 ov) | SLA: 318/2 (41.3 ov)",
+        "Western Province vs Titans (14th Match, TEST): Match drawn — WPR: 168/10 (55.3 ov) | TIT: 80/4 (26.6 ov)",
+        "Lions vs North West - Eastvaal Renault Dragons (16th Match, TEST): North West  -  Eastvaal Renault Dragons won by 9 wkts — LIONS: 187/10 (80.1 ov) & 145/10 (58.1 ov) | NWEST: 261/10 (79.2 ov) & 75/1 (19.6 ov)",
+        "Eastern Storm vs Northern Cape (9th Match, TEST): Northern Cape won by 10 wkts — ESTORM: 198/10 (53.3 ov) & 176/10 (69.5 ov) | NCAPE: 254/10 (96.2 ov) & 124/0 (20.1 ov)",
+        "Zimbabwe A vs Ireland A (4th unofficial ODI, ODI): Ireland A won by 7 wkts — ZIMA: 209/10 (45.3 ov) | IREA: 210/3 (33.1 ov)"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Record-Breaking Performances",
+      "id": "records"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Hundred adds semi-finals from 2027 — An extra match will be added to The Hundred for the first time in 2027 with the introduction of four-team semi-finals.",
+        "Dottin out to 'free ball' after historic WBBL decision — Brisbane's Sarah Glenn bowls to an empty set of stumps to dismiss Melbourne Renegade's Deandra Dottin after she is deeme",
+        "Sooryavanshi, 15, breaks sixes record by scoring 204 off 53 balls — India's 15-year-old sensation Vaibhav Sooryavanshi blazes 204 from 53 balls for India A, almost halving the record for t",
+        "Test Match Special Podcast — Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+        "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Top Cricket Headlines",
+      "id": "headlines"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "New Zealand v India - second Test scorecard",
+        "Adelaide Strikers v Hobart Hurricanes - WBBL scorecard",
+        "Cricket Australia may not like sandpaper forum findings - Vaughan",
+        "Redmayne stars as Heat beat Scorchers - WBBL scorecard",
+        "Australia drop Lyon for New Zealand Tests"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
