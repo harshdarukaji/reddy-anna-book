@@ -1,0 +1,194 @@
+{
+  "slug": "cricket-daily-digest-2026-12-05",
+  "title": "Cricket Daily Digest — Saturday, 5 December 2026 | Match Previews & Results",
+  "description": "Daily cricket digest: upcoming 14+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+  "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Saturday, 5 December 2026.",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "cricket daily digest",
+    "upcoming cricket matches",
+    "cricket results today"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "readingTime": 7,
+  "source": "Cricbuzz + BBC Sport",
+  "image": "/images/blog/cricket-news.jpg",
+  "imageAlt": "Cricket daily digest 2026-12-05 — match previews and results",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Your complete cricket briefing for Saturday, 5 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+    },
+    {
+      "type": "h2",
+      "text": "Upcoming Cricket Matches",
+      "id": "upcoming-matches"
+    },
+    {
+      "type": "p",
+      "text": "Fixtures scheduled in the coming days across international and league cricket:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Date (IST)",
+        "Match",
+        "Format",
+        "Venue",
+        "Series"
+      ],
+      "rows": [
+        [
+          "Sun, 6 Dec, 2026, 8:45 am",
+          "Nepal vs Uganda",
+          "ODI",
+          "Kirtipur",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Sun, 6 Dec, 2026, 8:45 am",
+          "Italy vs Namibia",
+          "ODI",
+          "Kathmandu",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Sun, 6 Dec, 2026, 1:30 pm",
+          "South Africa A vs England Lions",
+          "ODI",
+          "Paarl",
+          "England Lions tour of South Africa, 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 6:00 pm",
+          "India A Women vs England A Women",
+          "T20",
+          "Pune",
+          "England A Women tour of India 2026"
+        ],
+        [
+          "Sun, 6 Dec, 2026, 1:00 pm",
+          "India Women U19 vs England Women U19",
+          "T20",
+          "Surat",
+          "England Women U19 tour of India 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 1:30 pm",
+          "Nepal A vs Thailand",
+          "T20",
+          "Gelephu",
+          "Gelephu Men's T20I Series, 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 1:50 pm",
+          "Perth Scorchers Women vs Sydney Sixers Women",
+          "T20",
+          "Sydney",
+          "WBBL 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 2:00 pm",
+          "Eldoret Tigers vs London Giants",
+          "T20",
+          "Nairobi",
+          "Super 90 League 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 3:00 pm",
+          "Chola Kings Tamilnadu vs Himachal Titans",
+          "T20",
+          "Bengaluru",
+          "Indian Softball Cricket League 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 5:00 pm",
+          "Meru Thunders vs Punjab Titans",
+          "T20",
+          "Nairobi",
+          "Super 90 League 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 5:00 pm",
+          "WB Maa Dugga Warriors vs Gujarat Gladiators",
+          "T20",
+          "Bengaluru",
+          "Indian Softball Cricket League 2026"
+        ],
+        [
+          "Sat, 5 Dec, 2026, 7:00 pm",
+          "UP Purvanchal vs OD Kalinga Knights",
+          "T20",
+          "Bengaluru",
+          "Indian Softball Cricket League 2026"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Latest Match Results — Who Won?",
+      "id": "latest-results"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Jersey vs United Arab Emirates (3rd Match, ODI): United Arab Emirates won by 8 wkts — JER: 105/10 (38.1 ov) | UAE: 106/2 (19.4 ov)",
+        "South Africa vs Bangladesh (2nd ODI, ODI): South Africa won by 123 runs — RSA: 357/8 (49.6 ov) | BAN: 234/10 (39.4 ov)",
+        "England Lions vs South Africa A (2nd Unofficial ODI, ODI): South Africa A won by 4 wkts — ENGA: 251/10 (49.4 ov) | RSAA: 252/6 (39.6 ov)",
+        "Nepal vs Italy (1st Match, ODI): Italy won by 7 wkts — NEP: 157/10 (46.3 ov) | ITA: 158/3 (34.2 ov)",
+        "Namibia vs Uganda (2nd Match, ODI): Namibia won by 108 runs — NAM: 262/8 (49.6 ov) | UGA: 154/10 (40.3 ov)",
+        "Victoria vs Queensland (17th Match, TEST): Victoria won by an innings and 118 runs — VIC: 379/10 (133.4 ov) | QL: 135/10 (72.4 ov) & 126/10 (59.4 ov)",
+        "Bangladesh vs South Africa (1st ODI, ODI): South Africa won by 6 wkts — BAN: 245/10 (49.3 ov) | RSA: 249/4 (36.5 ov)",
+        "South Africa A vs England Lions (1st Unofficial ODI, ODI): England Lions won by 1 wkt — RSAA: 282/6 (49.6 ov) | ENGA: 283/9 (48.6 ov)"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Record-Breaking Performances",
+      "id": "records"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Test Match Special Podcast — Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+        "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Top Cricket Headlines",
+      "id": "headlines"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "ECB could block players from Afghanistan league",
+        "South Africa thrash Bangladesh in second ODI - scorecard",
+        "Essex paceman Porter agrees contract extension",
+        "Tribe aiming for more England games after debut",
+        "One-quarter of players say Tests most important format"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
