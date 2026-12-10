@@ -3,6 +3,1024 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2026-12-10",
+    "title": "Cricket Daily Digest — Thursday, 10 December 2026 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 18+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Thursday, 10 December 2026.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2026-12-10 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Thursday, 10 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Fri, 11 Dec, 2026, 4:00 am",
+            "West Indies Women vs Pakistan Women",
+            "T20",
+            "Roseau, Dominica",
+            "Pakistan Women tour of West Indies, 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 7:00 am",
+            "Indonesia vs Cambodia",
+            "T20",
+            "Bali",
+            "Cambodia tour of Indonesia, 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 10:00 am",
+            "Pakistan Women U19 vs Thailand Women U19",
+            "T20",
+            "Dubai",
+            "ACC Women's U19 Asia Cup 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 11:30 am",
+            "Indonesia vs Cambodia",
+            "T20",
+            "Bali",
+            "Cambodia tour of Indonesia, 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 2:00 pm",
+            "India A Women vs England A Women",
+            "ODI",
+            "Mumbai",
+            "England A Women tour of India 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 2:30 pm",
+            "India Women U19 vs Indonesia Women U19",
+            "T20",
+            "Dubai",
+            "ACC Women's U19 Asia Cup 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 3:30 pm",
+            "Singapore vs Uzbekistan",
+            "T20",
+            "Singapore",
+            "Uzbekistan tour of Singapore, 2026"
+          ],
+          [
+            "Thu, 10 Dec, 2026, 8:00 pm",
+            "Gulf Giants vs Dubai Capitals",
+            "T20",
+            "Dubai",
+            "ILT20 026"
+          ],
+          [
+            "Thu, 10 Dec, 2026, 9:00 pm",
+            "Delhi Dare Strikers vs WB Maa Dugga Warriors",
+            "T20",
+            "Bengaluru",
+            "Indian Softball Cricket League 2026"
+          ],
+          [
+            "Thu, 10 Dec, 2026, 9:30 pm",
+            "South Africa vs Bangladesh",
+            "T20",
+            "Kimberley",
+            "SA v BAN 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 9:00 am",
+            "Maldives vs Nepal A",
+            "T20",
+            "Gelephu",
+            "Gelephu Men's T20I Series, 2026"
+          ],
+          [
+            "Fri, 11 Dec, 2026, 1:00 pm",
+            "Bhutan vs Thailand",
+            "T20",
+            "Gelephu",
+            "Gelephu Men's T20I Series, 2026"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Namibia vs Kuwait (12th Match, ODI): Namibia won by 240 runs — NAM: 391/5 (49.6 ov) | KUW: 151/10 (33.5 ov)",
+          "Nepal vs United Arab Emirates (11th Match, ODI): Nepal won by 64 runs — NEP: 141/10 (39.2 ov) | UAE: 77/10 (25.3 ov)",
+          "Canada vs Italy (9th Match, ODI): Italy won by 6 wkts — CAN: 233/10 (49.6 ov) | ITA: 234/4 (46.4 ov)",
+          "Uganda vs Jersey (10th Match, ODI): Uganda won by 32 runs — UGA: 291/8 (49.6 ov) | JER: 259/10 (49.1 ov)",
+          "Bangladesh vs South Africa (3rd ODI, ODI): South Africa won by 3 wkts — BAN: 271/9 (49.6 ov) | RSA: 274/7 (47.6 ov)",
+          "Kuwait vs Jersey (7th Match, ODI): Jersey won by 4 wkts — KUW: 175/7 (49.6 ov) | JER: 178/6 (39.3 ov)",
+          "United Arab Emirates vs Canada (8th Match, ODI): Canada won by 2 wkts — UAE: 219/10 (48.4 ov) | CAN: 220/8 (49.1 ov)",
+          "Northern Districts vs Canterbury (8th Match, TEST): Canterbury won by 7 wkts — ND: 158/10 (49.2 ov) & 205/10 (53.1 ov) | CNTBRY: 285/10 (70.3 ov) & 82/3 (17.1 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Filer's need for speed - being the fastest female bowler in England — England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
+          "Test Match Special Podcast — Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Boos turn to cheers for Cummins before NZ dig in",
+          "England told to stay vigilant after armed robbery near hotel",
+          "Hollioake leaves Kent to become Surrey head coach",
+          "CSA Invitation XI v England - warm-up scorecard",
+          "Rizwan claims Pakistan police took phone against his will during England tour"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-10-boos-turn-to-cheers-for-cummins-before-nz-dig-in",
+    "title": "Boos turn to cheers for Cummins before NZ dig in | Cricket News",
+    "description": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+    "excerpt": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Boos turn to cheers for Cummins before NZ dig in",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Boos turn to cheers for Cummins before NZ dig in. Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-10-england-told-to-stay-vigilant-after-armed-robbery-",
+    "title": "England told to stay vigilant after armed robbery near hotel | Cricket News",
+    "description": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
+    "excerpt": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: England told to stay vigilant after armed robbery near hotel",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: England told to stay vigilant after armed robbery near hotel. England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-10-filer-s-need-for-speed-being-the-fastest-female-bo",
+    "title": "Filer's need for speed - being the fastest female bowler in England | Cricket News",
+    "description": "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
+    "excerpt": "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Filer's need for speed - being the fastest female bowler in England",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Filer's need for speed - being the fastest female bowler in England. England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown."
+      },
+      {
+        "type": "p",
+        "text": "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-10-hollioake-leaves-kent-to-become-surrey-head-coach",
+    "title": "Hollioake leaves Kent to become Surrey head coach | Cricket News",
+    "description": "Surrey appoint former captain Adam Hollioake as their new head coach, months after he led Kent to promotion.",
+    "excerpt": "Surrey appoint former captain Adam Hollioake as their new head coach, months after he led Kent to promotion.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Hollioake leaves Kent to become Surrey head coach",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Hollioake leaves Kent to become Surrey head coach. Surrey appoint former captain Adam Hollioake as their new head coach, months after he led Kent to promotion."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-10-test-match-special-podcast",
+    "title": "Test Match Special Podcast | Cricket News",
+    "description": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+    "excerpt": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sounds/play/p0pnlrq2?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Test Match Special Podcast",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Test Match Special Podcast. Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence."
+      },
+      {
+        "type": "p",
+        "text": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-10-which-england-player-has-had-the-most-test-team-ma",
+    "title": "Which England player has had the most Test team-mates? | Cricket News",
+    "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Which England player has had the most Test team-mates?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Which England player has had the most Test team-mates?. BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "p",
+        "text": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-nam-vs-kuw-2026-12-10",
+    "title": "Namibia won by 240 runs | 12th Match Cricket News",
+    "description": "Namibia vs Kuwait result: Namibia won by 240 runs. Scores, player of the match, and pitch report.",
+    "excerpt": "Namibia won by 240 runs — NAM: 391/5 (49.6 ov) | KUW: 151/10 (33.5 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Namibia vs Kuwait result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Namibia vs Kuwait cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Namibia vs Kuwait (12th Match, ODI) — Namibia won by 240 runs. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Namibia",
+            "391/5 (49.6 ov)"
+          ],
+          [
+            "Kuwait",
+            "151/10 (33.5 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Namibia won by 240 runs."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Namibia chose batting."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Michael van Lingen delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-nep-vs-uae-2026-12-10",
+    "title": "Nepal won by 64 runs | 11th Match Cricket News",
+    "description": "Nepal vs United Arab Emirates result: Nepal won by 64 runs. Scores, player of the match, and pitch report.",
+    "excerpt": "Nepal won by 64 runs — NEP: 141/10 (39.2 ov) | UAE: 77/10 (25.3 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Nepal vs United Arab Emirates result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Nepal vs United Arab Emirates cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Nepal vs United Arab Emirates (11th Match, ODI) — Nepal won by 64 runs. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Nepal",
+            "141/10 (39.2 ov)"
+          ],
+          [
+            "United Arab Emirates",
+            "77/10 (25.3 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Nepal won by 64 runs."
+      },
+      {
+        "type": "p",
+        "text": "Toss: United Arab Emirates chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Lalit Rajbanshi delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-idn-vs-cbd-2026-12-11",
+    "title": "Indonesia vs Cambodia Preview — Pitch, Weather & Lineup | 2nd T20I",
+    "description": "Indonesia vs Cambodia preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Fri, 11 Dec, 2026, 7:00 am.",
+    "excerpt": "Indonesia vs Cambodia — pitch: Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Light drizzle · High 30°C / Low 29°C · Rain: 0.6 mm · Wind: up to 30 km/h. Light…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Indonesia vs Cambodia",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Indonesia vs Cambodia cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Indonesia face Cambodia in 2nd T20I (T20) on Fri, 11 Dec, 2026, 7:00 am at Udayana Cricket Ground Bali. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Indonesia vs Cambodia"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Cambodia tour of Indonesia, 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Fri, 11 Dec, 2026, 7:00 am"
+          ],
+          [
+            "Venue",
+            "Udayana Cricket Ground Bali"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 11, 01:30 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 160–180 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 30°C / Low 29°C · Rain: 0.6 mm · Wind: up to 30 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-pakwu19-vs-twu19-2026-12-11",
+    "title": "Pakistan Women U19 vs Thailand Women U19 Preview — Pitch, Weather & Lineup | 1st Match, Group A",
+    "description": "Pakistan Women U19 vs Thailand Women U19 preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Fri, 11 Dec, 2026, 10:00 am.",
+    "excerpt": "Pakistan Women U19 vs Thailand Women U19 — pitch: Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Clear sky · High 24°C / Low 21°C · Rain: 0 mm · Wind: up to 29 km/h. Dry conditi…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Pakistan Women U19 vs Thailand Women U19",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Pakistan Women U19 vs Thailand Women U19 cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Pakistan Women U19 face Thailand Women U19 in 1st Match, Group A (T20) on Fri, 11 Dec, 2026, 10:00 am at ICC Academy Ground No 2 Dubai. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Pakistan Women U19 vs Thailand Women U19"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "ACC Women's U19 Asia Cup 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Fri, 11 Dec, 2026, 10:00 am"
+          ],
+          [
+            "Venue",
+            "ICC Academy Ground No 2 Dubai"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 11, 04:30 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 160–180 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Clear sky · High 24°C / Low 21°C · Rain: 0 mm · Wind: up to 29 km/h. Dry conditions expected — good for batting if the pitch is true."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-wiw-vs-pakw-2026-12-10",
+    "title": "West Indies Women vs Pakistan Women Preview — Pitch, Weather & Lineup | 2nd T20I",
+    "description": "West Indies Women vs Pakistan Women preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Fri, 11 Dec, 2026, 4:00 am.",
+    "excerpt": "West Indies Women vs Pakistan Women — pitch: Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Light drizzle · High 29°C / Low 24°C · Rain: 1.9 mm · Wind: up to 25 km/h. Light…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "West Indies Women vs Pakistan Women",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "West Indies Women vs Pakistan Women cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: West Indies Women face Pakistan Women in 2nd T20I (T20) on Fri, 11 Dec, 2026, 4:00 am at Windsor Park Roseau, Dominica. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "West Indies Women vs Pakistan Women"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Pakistan Women tour of West Indies, 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Fri, 11 Dec, 2026, 4:00 am"
+          ],
+          [
+            "Venue",
+            "Windsor Park Roseau, Dominica"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 10, 22:30 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 160–180 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 29°C / Low 24°C · Rain: 1.9 mm · Wind: up to 25 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-09",
     "title": "Cricket Daily Digest — Wednesday, 9 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 18+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
