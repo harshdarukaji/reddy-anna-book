@@ -3,6 +3,1079 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2026-12-12",
+    "title": "Cricket Daily Digest — Saturday, 12 December 2026 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 23+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Saturday, 12 December 2026.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2026-12-12 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Saturday, 12 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Sun, 13 Dec, 2026, 8:45 am",
+            "Uganda vs Kuwait",
+            "ODI",
+            "Kirtipur",
+            "ICC Cricket World Cup Qualifier Play-off"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 8:45 am",
+            "United Arab Emirates vs Italy",
+            "ODI",
+            "Kathmandu",
+            "ICC Cricket World Cup Qualifier Play-off"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 12:30 pm",
+            "KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos",
+            "ODI",
+            "Pietermaritzburg",
+            "CSA Provincial One-Day Challenge Divisio"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 1:30 pm",
+            "Limpopo vs Eastern Storm",
+            "ODI",
+            "Polokwane",
+            "CSA Provincial One-Day Challenge Divisio"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 1:30 pm",
+            "South Western Districts vs Northern Cape",
+            "ODI",
+            "Oudtshoorn",
+            "CSA Provincial One-Day Challenge Divisio"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 2:00 pm",
+            "India vs Sri Lanka",
+            "ODI",
+            "Visakhapatnam",
+            "India v Sri Lanka"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 4:00 am",
+            "West Indies Women vs Pakistan Women",
+            "T20",
+            "Roseau, Dominica",
+            "Pakistan Women tour of West Indies, 2026"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 6:00 am",
+            "Indonesia vs Cambodia",
+            "T20",
+            "Bali",
+            "Cambodia tour of Indonesia, 2026"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 10:30 am",
+            "Indonesia Women U19 vs Thailand Women U19",
+            "T20",
+            "Dubai",
+            "ACC Women's U19 Asia Cup 2026"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 2:30 pm",
+            "India Women U19 vs Pakistan Women U19",
+            "T20",
+            "Dubai",
+            "ACC Women's U19 Asia Cup 2026"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 3:30 pm",
+            "Singapore vs Uzbekistan",
+            "T20",
+            "Singapore",
+            "Uzbekistan tour of Singapore, 2026"
+          ],
+          [
+            "Sun, 13 Dec, 2026, 6:30 pm",
+            "Gambia vs Mali",
+            "T20",
+            "TBC",
+            "Mali tour of Gambia"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Jersey vs Nepal (13th Match, ODI): Nepal won by 3 wkts — JER: 168/9 (49.6 ov) | NEP: 172/7 (39.2 ov)",
+          "Namibia vs Canada (14th Match, ODI): Canada won by 6 wkts — NAM: 209/6 (49.6 ov) | CAN: 211/4 (39.5 ov)",
+          "Nepal vs United Arab Emirates (11th Match, ODI): Nepal won by 64 runs — NEP: 141/10 (39.2 ov) | UAE: 77/10 (25.3 ov)",
+          "Namibia vs Kuwait (12th Match, ODI): Namibia won by 240 runs — NAM: 391/5 (49.6 ov) | KUW: 151/10 (33.5 ov)",
+          "Cricket South Africa Invitation XI vs England (3 Days Warm-Up Match, TEST): England won by 6 wkts — CSA Inv XI: 52/10 (29.3 ov) & 192/4 (62.6 ov) | ENG: 369/10 (73.4 ov) & 186/4 (36.5 ov)",
+          "Uganda vs Jersey (10th Match, ODI): Uganda won by 32 runs — UGA: 291/8 (49.6 ov) | JER: 259/10 (49.1 ov)",
+          "Canada vs Italy (9th Match, ODI): Italy won by 6 wkts — CAN: 233/10 (49.6 ov) | ITA: 234/4 (46.4 ov)",
+          "Bangladesh vs South Africa (3rd ODI, ODI): South Africa won by 3 wkts — BAN: 271/9 (49.6 ov) | RSA: 274/7 (47.6 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Test Match Special Podcast — Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Australia face battle to save first Test in Perth",
+          "South Africa v Bangladesh - second T20 scorecard",
+          "Scorchers beat Renegades in Big Bash opener in Chennai - scorecard",
+          "Duckett relishing 'fresh start' post Bazball",
+          "Cummins takes stunning catch but New Zealand in lead"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-12-australia-face-battle-to-save-first-test-in-perth",
+    "title": "Australia face battle to save first Test in Perth | Cricket News",
+    "description": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
+    "excerpt": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Australia face battle to save first Test in Perth",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Australia face battle to save first Test in Perth. Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-12-scorchers-beat-renegades-in-big-bash-opener-in-che",
+    "title": "Scorchers beat Renegades in Big Bash opener in Chennai - scorecard | Cricket News",
+    "description": "Latest scorecard as Melbourne Renegades face Perth Scorchers in the Big Bash League.",
+    "excerpt": "Latest scorecard as Melbourne Renegades face Perth Scorchers in the Big Bash League.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243216?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Scorchers beat Renegades in Big Bash opener in Chennai - scorecard",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Scorchers beat Renegades in Big Bash opener in Chennai - scorecard. Latest scorecard as Melbourne Renegades face Perth Scorchers in the Big Bash League."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-12-south-africa-v-bangladesh-second-t20-scorecard",
+    "title": "South Africa v Bangladesh - second T20 scorecard | Cricket News",
+    "description": "Latest scorecard as South Africa face Bangladesh in the second T20 international at Benoni.",
+    "excerpt": "Latest scorecard as South Africa face Bangladesh in the second T20 international at Benoni.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237006?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: South Africa v Bangladesh - second T20 scorecard",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: South Africa v Bangladesh - second T20 scorecard. Latest scorecard as South Africa face Bangladesh in the second T20 international at Benoni."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-12-test-match-special-podcast",
+    "title": "Test Match Special Podcast | Cricket News",
+    "description": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+    "excerpt": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sounds/play/p0pnlrq2?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Test Match Special Podcast",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Test Match Special Podcast. Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence."
+      },
+      {
+        "type": "p",
+        "text": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-12-which-england-player-has-had-the-most-test-team-ma",
+    "title": "Which England player has had the most Test team-mates? | Cricket News",
+    "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Which England player has had the most Test team-mates?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Which England player has had the most Test team-mates?. BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "p",
+        "text": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-jer-vs-nep-2026-12-12",
+    "title": "Nepal won by 3 wkts | 13th Match Cricket News",
+    "description": "Jersey vs Nepal result: Nepal won by 3 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Nepal won by 3 wkts — JER: 168/9 (49.6 ov) | NEP: 172/7 (39.2 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Jersey vs Nepal result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Jersey vs Nepal cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Jersey vs Nepal (13th Match, ODI) — Nepal won by 3 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Jersey",
+            "168/9 (49.6 ov)"
+          ],
+          [
+            "Nepal",
+            "172/7 (39.2 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Nepal won by 3 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Jersey chose batting."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Basir Ahamad delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-nam-vs-can-2026-12-12",
+    "title": "Canada won by 6 wkts | 14th Match Cricket News",
+    "description": "Namibia vs Canada result: Canada won by 6 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Canada won by 6 wkts — NAM: 209/6 (49.6 ov) | CAN: 211/4 (39.5 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Namibia vs Canada result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Namibia vs Canada cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Namibia vs Canada (14th Match, ODI) — Canada won by 6 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Namibia",
+            "209/6 (49.6 ov)"
+          ],
+          [
+            "Canada",
+            "211/4 (39.5 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Canada won by 6 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Canada chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Ali Nadeem delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-kznin-vs-mpr-2026-12-13",
+    "title": "KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos Preview — Pitch, Weather & Lineup | 11th Match",
+    "description": "KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Sun, 13 Dec, 2026, 12:30 pm.",
+    "excerpt": "KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Thunderstorm · High 20°C / Low 15°C · Rain: 15.1 mm · Wind: up to 18 km/h. Rain …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: KwaZulu-Natal Inland Tuskers face Mpumalanga Rhinos in 11th Match (ODI) on Sun, 13 Dec, 2026, 12:30 pm at City Oval Pietermaritzburg. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "CSA Provincial One-Day Challenge Division Two 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 13 Dec, 2026, 12:30 pm"
+          ],
+          [
+            "Venue",
+            "City Oval Pietermaritzburg"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 13, 08:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Thunderstorm · High 20°C / Low 15°C · Rain: 15.1 mm · Wind: up to 18 km/h. Rain likely — DLS may apply; favour bowlers who hit the deck and teams with depth."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-limpo-vs-estorm-2026-12-13",
+    "title": "Limpopo vs Eastern Storm Preview — Pitch, Weather & Lineup | 12th Match",
+    "description": "Limpopo vs Eastern Storm preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Sun, 13 Dec, 2026, 1:30 pm.",
+    "excerpt": "Limpopo vs Eastern Storm — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Rain showers · High 33°C / Low 19°C · Rain: 5.4 mm · Wind: up to 23 km/h. Rain l…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Limpopo vs Eastern Storm",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Limpopo vs Eastern Storm cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Limpopo face Eastern Storm in 12th Match (ODI) on Sun, 13 Dec, 2026, 1:30 pm at Polokwane Cricket Club Polokwane. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Limpopo vs Eastern Storm"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "CSA Provincial One-Day Challenge Division Two 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 13 Dec, 2026, 1:30 pm"
+          ],
+          [
+            "Venue",
+            "Polokwane Cricket Club Polokwane"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 13, 08:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Rain showers · High 33°C / Low 19°C · Rain: 5.4 mm · Wind: up to 23 km/h. Rain likely — DLS may apply; favour bowlers who hit the deck and teams with depth."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-uae-vs-ita-2026-12-13",
+    "title": "United Arab Emirates vs Italy Preview — Pitch, Weather & Lineup | 16th Match",
+    "description": "United Arab Emirates vs Italy preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Sun, 13 Dec, 2026, 8:45 am.",
+    "excerpt": "United Arab Emirates vs Italy — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Rain showers · High 15°C / Low 7°C · Rain: 7.4 mm · Wind: up to 6 km/h. Rain lik…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "United Arab Emirates vs Italy",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "United Arab Emirates vs Italy cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: United Arab Emirates face Italy in 16th Match (ODI) on Sun, 13 Dec, 2026, 8:45 am at Mulpani Cricket Ground Kathmandu. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "United Arab Emirates vs Italy"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "ICC Cricket World Cup Qualifier Play-off 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 13 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "Mulpani Cricket Ground Kathmandu"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 13, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Rain showers · High 15°C / Low 7°C · Rain: 7.4 mm · Wind: up to 6 km/h. Rain likely — DLS may apply; favour bowlers who hit the deck and teams with depth."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-uga-vs-kuw-2026-12-13",
+    "title": "Uganda vs Kuwait Preview — Pitch, Weather & Lineup | 15th Match",
+    "description": "Uganda vs Kuwait preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Sun, 13 Dec, 2026, 8:45 am.",
+    "excerpt": "Uganda vs Kuwait — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Rain showers · High 14°C / Low 6°C · Rain: 7.2 mm · Wind: up to 5 km/h. Rain lik…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Uganda vs Kuwait",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Uganda vs Kuwait cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Uganda face Kuwait in 15th Match (ODI) on Sun, 13 Dec, 2026, 8:45 am at Tribhuvan University International Cricket Ground Kirtipur. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Uganda vs Kuwait"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "ICC Cricket World Cup Qualifier Play-off 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 13 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "Tribhuvan University International Cricket Ground Kirtipur"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 13, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Rain showers · High 14°C / Low 6°C · Rain: 7.2 mm · Wind: up to 5 km/h. Rain likely — DLS may apply; favour bowlers who hit the deck and teams with depth."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-11",
     "title": "Cricket Daily Digest — Friday, 11 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 16+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
