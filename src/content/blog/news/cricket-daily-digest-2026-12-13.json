@@ -1,0 +1,194 @@
+{
+  "slug": "cricket-daily-digest-2026-12-13",
+  "title": "Cricket Daily Digest — Sunday, 13 December 2026 | Match Previews & Results",
+  "description": "Daily cricket digest: upcoming 33+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+  "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Sunday, 13 December 2026.",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "cricket daily digest",
+    "upcoming cricket matches",
+    "cricket results today"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "readingTime": 7,
+  "source": "Cricbuzz + BBC Sport",
+  "image": "/images/blog/cricket-news.jpg",
+  "imageAlt": "Cricket daily digest 2026-12-13 — match previews and results",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Your complete cricket briefing for Sunday, 13 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+    },
+    {
+      "type": "h2",
+      "text": "Upcoming Cricket Matches",
+      "id": "upcoming-matches"
+    },
+    {
+      "type": "p",
+      "text": "Fixtures scheduled in the coming days across international and league cricket:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Date (IST)",
+        "Match",
+        "Format",
+        "Venue",
+        "Series"
+      ],
+      "rows": [
+        [
+          "Mon, 14 Dec, 2026, 8:45 am",
+          "Nepal vs Canada",
+          "ODI",
+          "Kirtipur",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 8:45 am",
+          "Jersey vs Namibia",
+          "ODI",
+          "Kathmandu",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Baroda vs Vidarbha",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Railways vs Uttarakhand",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Tamil Nadu vs Bihar",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Jammu and Kashmir vs Gujarat",
+          "ODI",
+          "Alur",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Saurashtra vs Jharkhand",
+          "ODI",
+          "Alur",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Services vs Mumbai",
+          "ODI",
+          "Alur",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Maharashtra vs Chhattisgarh",
+          "ODI",
+          "Ahmedabad",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Punjab vs Himachal Pradesh",
+          "ODI",
+          "Ahmedabad",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Chandigarh vs Rajasthan",
+          "ODI",
+          "Ahmedabad",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 14 Dec, 2026, 9:00 am",
+          "Goa vs Delhi",
+          "ODI",
+          "Nadiad",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Latest Match Results — Who Won?",
+      "id": "latest-results"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Uganda vs Kuwait (15th Match, ODI): Uganda won by 15 runs — UGA: 246/10 (49.6 ov) | KUW: 231/10 (48.3 ov)",
+        "Italy vs United Arab Emirates (16th Match, ODI): United Arab Emirates won by 6 wkts — ITA: 187/10 (42.5 ov) | UAE: 193/4 (45.5 ov)",
+        "Namibia vs Canada (14th Match, ODI): Canada won by 6 wkts — NAM: 209/6 (49.6 ov) | CAN: 211/4 (39.5 ov)",
+        "Jersey vs Nepal (13th Match, ODI): Nepal won by 3 wkts — JER: 168/9 (49.6 ov) | NEP: 172/7 (39.2 ov)",
+        "Limpopo vs Eastern Storm (12th Match, TEST): Match drawn — LIMPO: 268/10 (88.5 ov) & 255/5 (63.6 ov) | ESTORM: 213/10 (69.4 ov) & 181/4 (39.3 ov)",
+        "South Western Districts vs Northern Cape (10th Match, TEST): Match drawn — SWD: 460/10 (124.5 ov) | NCAPE: 346/9 (131.6 ov)",
+        "Mpumalanga Rhinos vs KwaZulu-Natal Inland Tuskers (11th Match, TEST): Match drawn — MPR: 139/10 (45.3 ov) & 155/7 (61.2 ov) | KZNIN: 454/7 (97.4 ov)",
+        "Nepal vs United Arab Emirates (11th Match, ODI): Nepal won by 64 runs — NEP: 141/10 (39.2 ov) | UAE: 77/10 (25.3 ov)"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Record-Breaking Performances",
+      "id": "records"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Test Match Special Podcast — Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+        "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Top Cricket Headlines",
+      "id": "headlines"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Australia grind out draw against New Zealand",
+        "India v Sri Lanka - first ODI scorecard",
+        "South Africa v Bangladesh - third T20 scorecard",
+        "Scorchers beat Renegades in Big Bash opener in Chennai - scorecard",
+        "Australia face battle to save first Test in Perth"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
