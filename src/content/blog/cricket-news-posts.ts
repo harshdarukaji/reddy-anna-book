@@ -3,6 +3,1211 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2026-12-16",
+    "title": "Cricket Daily Digest — Wednesday, 16 December 2026 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 19+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Wednesday, 16 December 2026.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2026-12-16 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Wednesday, 16 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Thu, 17 Dec, 2026, 6:00 am",
+            "Australia vs New Zealand",
+            "TEST",
+            "Adelaide",
+            "New Zealand tour of Australia, 2026-27"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 8:45 am",
+            "Italy vs Kuwait",
+            "ODI",
+            "Kirtipur",
+            "ICC Cricket World Cup Qualifier Play-off"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 8:45 am",
+            "Jersey vs Canada",
+            "ODI",
+            "Kathmandu",
+            "ICC Cricket World Cup Qualifier Play-off"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "South Africa vs England",
+            "TEST",
+            "Johannesburg",
+            "SA v ENG 2026-27"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "Boland vs Lions",
+            "TEST",
+            "Paarl",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "Warriors vs Western Province",
+            "TEST",
+            "Gqeberha",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "Dolphins vs Titans",
+            "TEST",
+            "Durban",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "North West - Eastvaal Renault Dragons vs Knights",
+            "TEST",
+            "Potchefstroom",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "Border vs Eastern Storm",
+            "TEST",
+            "East London",
+            "CSA Three-Day Series Division Two 2026-2"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "Northern Cape vs KwaZulu-Natal Inland Tuskers",
+            "TEST",
+            "Kimberley",
+            "CSA Three-Day Series Division Two 2026-2"
+          ],
+          [
+            "Thu, 17 Dec, 2026, 1:30 pm",
+            "Mpumalanga Rhinos vs Limpopo",
+            "TEST",
+            "Mpumalanga",
+            "CSA Three-Day Series Division Two 2026-2"
+          ],
+          [
+            "Wed, 16 Dec, 2026, 6:30 pm",
+            "Gambia vs Mali",
+            "T20",
+            "Serrekunda",
+            "Mali tour of Gambia"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Vidarbha vs Madhya Pradesh (Group A, ODI): Vidarbha won by 77 runs — VID: 277/9 (49.6 ov) | MP: 200/10 (41.6 ov)",
+          "Saurashtra vs Gujarat (Group B, ODI): Gujarat won by 3 wkts — SAUR: 286/9 (49.6 ov) | GUJ: 290/7 (44.1 ov)",
+          "Delhi vs Punjab (Group C, ODI): Punjab won by 5 wkts — DEL: 325/9 (49.6 ov) | PUN: 329/5 (48.4 ov)",
+          "Maharashtra vs Rajasthan (Group C, ODI): Maharashtra won by 81 runs — MAH: 338/6 (49.6 ov) | RAJ: 257/10 (48.4 ov)",
+          "Railways vs Andhra (Group A, ODI): Andhra won by 6 wkts — RLYS: 282/8 (49.6 ov) | AP: 285/4 (47.6 ov)",
+          "Bihar vs Baroda (Group A, ODI): Baroda won by 6 wkts — BIH: 183/10 (40.3 ov) | BRD: 186/4 (23.3 ov)",
+          "Hyderabad vs Services (Group B, ODI): Hyderabad won by 148 runs — HYD: 358/7 (49.6 ov) | SER: 210/10 (48.6 ov)",
+          "Himachal Pradesh vs Chandigarh (Group C, ODI): Himachal Pradesh won by 4 runs — HP: 242/10 (48.6 ov) | CDG: 238/5 (42.6 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Carse recalled and in contention for first Test — Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in c",
+          "Test Match Special Podcast — Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Baker becomes IPL's most expensive England player & Stokes returns",
+          "Injuries decimate Australia & NZ for second Test",
+          "India v Sri Lanka - second ODI scorecard",
+          "Stokes makes Strikers debut in win over Thunder - Big Bash scorecard",
+          "Root 'grateful' for grandfather's influence"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-16-baker-becomes-ipl-s-most-expensive-england-player-",
+    "title": "Baker becomes IPL's most expensive England player & Stokes returns | Cricket News",
+    "description": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+    "excerpt": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Baker becomes IPL's most expensive England player & Stokes returns",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Baker becomes IPL's most expensive England player & Stokes returns. Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-16-carse-recalled-and-in-contention-for-first-test",
+    "title": "Carse recalled and in contention for first Test | Cricket News",
+    "description": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series ope",
+    "excerpt": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series ope",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Carse recalled and in contention for first Test",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Carse recalled and in contention for first Test. Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa."
+      },
+      {
+        "type": "p",
+        "text": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-16-india-v-sri-lanka-second-odi-scorecard",
+    "title": "India v Sri Lanka - second ODI scorecard | Cricket News",
+    "description": "Latest scorecard as India face Sri Lanka in the second one-day international in Bengaluru.",
+    "excerpt": "Latest scorecard as India face Sri Lanka in the second one-day international in Bengaluru.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237263?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: India v Sri Lanka - second ODI scorecard",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: India v Sri Lanka - second ODI scorecard. Latest scorecard as India face Sri Lanka in the second one-day international in Bengaluru."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-16-injuries-decimate-australia-nz-for-second-test",
+    "title": "Injuries decimate Australia & NZ for second Test | Cricket News",
+    "description": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
+    "excerpt": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Injuries decimate Australia & NZ for second Test",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Injuries decimate Australia & NZ for second Test. Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide"
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-16-test-match-special-podcast",
+    "title": "Test Match Special Podcast | Cricket News",
+    "description": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+    "excerpt": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sounds/play/p0pnlrq2?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Test Match Special Podcast",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Test Match Special Podcast. Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence."
+      },
+      {
+        "type": "p",
+        "text": "Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-16-which-england-player-has-had-the-most-test-team-ma",
+    "title": "Which England player has had the most Test team-mates? | Cricket News",
+    "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Which England player has had the most Test team-mates?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Which England player has had the most Test team-mates?. BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "p",
+        "text": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-del-vs-pun-2026-12-16",
+    "title": "Punjab won by 5 wkts | Group C Cricket News",
+    "description": "Delhi vs Punjab result: Punjab won by 5 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Punjab won by 5 wkts — DEL: 325/9 (49.6 ov) | PUN: 329/5 (48.4 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Delhi vs Punjab result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Delhi vs Punjab cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Delhi vs Punjab (Group C, ODI) — Punjab won by 5 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Delhi",
+            "325/9 (49.6 ov)"
+          ],
+          [
+            "Punjab",
+            "329/5 (48.4 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Punjab won by 5 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Punjab chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Hard, even surface — good for batters and fast bowlers; long boundaries."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-saur-vs-guj-2026-12-16",
+    "title": "Gujarat won by 3 wkts | Group B Cricket News",
+    "description": "Saurashtra vs Gujarat result: Gujarat won by 3 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Gujarat won by 3 wkts — SAUR: 286/9 (49.6 ov) | GUJ: 290/7 (44.1 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Saurashtra vs Gujarat result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Saurashtra vs Gujarat cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Saurashtra vs Gujarat (Group B, ODI) — Gujarat won by 3 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Saurashtra",
+            "286/9 (49.6 ov)"
+          ],
+          [
+            "Gujarat",
+            "290/7 (44.1 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Gujarat won by 3 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Gujarat chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Axar Patel delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-vid-vs-mp-2026-12-16",
+    "title": "Vidarbha won by 77 runs | Group A Cricket News",
+    "description": "Vidarbha vs Madhya Pradesh result: Vidarbha won by 77 runs. Scores, player of the match, and pitch report.",
+    "excerpt": "Vidarbha won by 77 runs — VID: 277/9 (49.6 ov) | MP: 200/10 (41.6 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Vidarbha vs Madhya Pradesh result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Vidarbha vs Madhya Pradesh cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Vidarbha vs Madhya Pradesh (Group A, ODI) — Vidarbha won by 77 runs. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Vidarbha",
+            "277/9 (49.6 ov)"
+          ],
+          [
+            "Madhya Pradesh",
+            "200/10 (41.6 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Vidarbha won by 77 runs."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Madhya Pradesh chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-aus-vs-nz-2026-12-17",
+    "title": "Australia vs New Zealand Preview — Pitch, Weather & Lineup | 2nd Test",
+    "description": "Australia vs New Zealand preview with pitch report, weather forecast, probable lineups, and betting insights for TEST on Thu, 17 Dec, 2026, 6:00 am.",
+    "excerpt": "Australia vs New Zealand — pitch: Pace and bounce typical of Australian wickets; good carry for fast bowlers.… Weather: Overcast · High 29°C / Low 16°C · Rain: 0 mm · Wind: up to 23 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Australia vs New Zealand",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Australia vs New Zealand cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Australia face New Zealand in 2nd Test (TEST) on Thu, 17 Dec, 2026, 6:00 am at Adelaide Oval Adelaide. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Australia vs New Zealand"
+          ],
+          [
+            "Format",
+            "TEST"
+          ],
+          [
+            "Series",
+            "New Zealand tour of Australia, 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 17 Dec, 2026, 6:00 am"
+          ],
+          [
+            "Venue",
+            "Adelaide Oval Adelaide"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 17, 00:30 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Pace and bounce typical of Australian wickets; good carry for fast bowlers."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 260–290 (ODI)."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 29°C / Low 16°C · Rain: 0 mm · Wind: up to 23 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-ita-vs-kuw-2026-12-17",
+    "title": "Italy vs Kuwait Preview — Pitch, Weather & Lineup | 21st Match",
+    "description": "Italy vs Kuwait preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Thu, 17 Dec, 2026, 8:45 am.",
+    "excerpt": "Italy vs Kuwait — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Drizzle · High 16°C / Low 3°C · Rain: 0.8 mm · Wind: up to 7 km/h. Light rain po…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Italy vs Kuwait",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Italy vs Kuwait cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Italy face Kuwait in 21st Match (ODI) on Thu, 17 Dec, 2026, 8:45 am at Tribhuvan University International Cricket Ground Kirtipur. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Italy vs Kuwait"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "ICC Cricket World Cup Qualifier Play-off 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 17 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "Tribhuvan University International Cricket Ground Kirtipur"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 17, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Drizzle · High 16°C / Low 3°C · Rain: 0.8 mm · Wind: up to 7 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-jer-vs-can-2026-12-17",
+    "title": "Jersey vs Canada Preview — Pitch, Weather & Lineup | 22nd Match",
+    "description": "Jersey vs Canada preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Thu, 17 Dec, 2026, 8:45 am.",
+    "excerpt": "Jersey vs Canada — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Light drizzle · High 15°C / Low 4°C · Rain: 0.1 mm · Wind: up to 9 km/h. Light r…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Jersey vs Canada",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Jersey vs Canada cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Jersey face Canada in 22nd Match (ODI) on Thu, 17 Dec, 2026, 8:45 am at Mulpani Cricket Ground Kathmandu. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Jersey vs Canada"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "ICC Cricket World Cup Qualifier Play-off 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 17 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "Mulpani Cricket Ground Kathmandu"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 17, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 15°C / Low 4°C · Rain: 0.1 mm · Wind: up to 9 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-rsa-vs-eng-2026-12-17",
+    "title": "South Africa vs England Preview — Pitch, Weather & Lineup | 1st Test",
+    "description": "South Africa vs England preview with pitch report, weather forecast, probable lineups, and betting insights for TEST on Thu, 17 Dec, 2026, 1:30 pm.",
+    "excerpt": "South Africa vs England — pitch: Bouncy South African surfaces; seam movement early, flatten for batters later.… Weather: Rain showers · High 29°C / Low 17°C · Rain: 2.6 mm · Wind: up to 14 km/h. Rain l…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "South Africa vs England",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "South Africa vs England cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: South Africa face England in 1st Test (TEST) on Thu, 17 Dec, 2026, 1:30 pm at The Wanderers Stadium Johannesburg. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "South Africa vs England"
+          ],
+          [
+            "Format",
+            "TEST"
+          ],
+          [
+            "Series",
+            "SA v ENG 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 17 Dec, 2026, 1:30 pm"
+          ],
+          [
+            "Venue",
+            "The Wanderers Stadium Johannesburg"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 17, 08:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Bouncy South African surfaces; seam movement early, flatten for batters later."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–280 (ODI)."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Rain showers · High 29°C / Low 17°C · Rain: 2.6 mm · Wind: up to 14 km/h. Rain likely — DLS may apply; favour bowlers who hit the deck and teams with depth."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-15",
     "title": "Cricket Daily Digest — Tuesday, 15 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 32+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",

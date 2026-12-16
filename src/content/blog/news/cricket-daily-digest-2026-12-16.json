@@ -1,0 +1,195 @@
+{
+  "slug": "cricket-daily-digest-2026-12-16",
+  "title": "Cricket Daily Digest — Wednesday, 16 December 2026 | Match Previews & Results",
+  "description": "Daily cricket digest: upcoming 19+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+  "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Wednesday, 16 December 2026.",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "cricket daily digest",
+    "upcoming cricket matches",
+    "cricket results today"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "readingTime": 7,
+  "source": "Cricbuzz + BBC Sport",
+  "image": "/images/blog/cricket-news.jpg",
+  "imageAlt": "Cricket daily digest 2026-12-16 — match previews and results",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Your complete cricket briefing for Wednesday, 16 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+    },
+    {
+      "type": "h2",
+      "text": "Upcoming Cricket Matches",
+      "id": "upcoming-matches"
+    },
+    {
+      "type": "p",
+      "text": "Fixtures scheduled in the coming days across international and league cricket:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Date (IST)",
+        "Match",
+        "Format",
+        "Venue",
+        "Series"
+      ],
+      "rows": [
+        [
+          "Thu, 17 Dec, 2026, 6:00 am",
+          "Australia vs New Zealand",
+          "TEST",
+          "Adelaide",
+          "New Zealand tour of Australia, 2026-27"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 8:45 am",
+          "Italy vs Kuwait",
+          "ODI",
+          "Kirtipur",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 8:45 am",
+          "Jersey vs Canada",
+          "ODI",
+          "Kathmandu",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "South Africa vs England",
+          "TEST",
+          "Johannesburg",
+          "SA v ENG 2026-27"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "Boland vs Lions",
+          "TEST",
+          "Paarl",
+          "CSA Four-Day Series Division One 2026-27"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "Warriors vs Western Province",
+          "TEST",
+          "Gqeberha",
+          "CSA Four-Day Series Division One 2026-27"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "Dolphins vs Titans",
+          "TEST",
+          "Durban",
+          "CSA Four-Day Series Division One 2026-27"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "North West - Eastvaal Renault Dragons vs Knights",
+          "TEST",
+          "Potchefstroom",
+          "CSA Four-Day Series Division One 2026-27"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "Border vs Eastern Storm",
+          "TEST",
+          "East London",
+          "CSA Three-Day Series Division Two 2026-2"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "Northern Cape vs KwaZulu-Natal Inland Tuskers",
+          "TEST",
+          "Kimberley",
+          "CSA Three-Day Series Division Two 2026-2"
+        ],
+        [
+          "Thu, 17 Dec, 2026, 1:30 pm",
+          "Mpumalanga Rhinos vs Limpopo",
+          "TEST",
+          "Mpumalanga",
+          "CSA Three-Day Series Division Two 2026-2"
+        ],
+        [
+          "Wed, 16 Dec, 2026, 6:30 pm",
+          "Gambia vs Mali",
+          "T20",
+          "Serrekunda",
+          "Mali tour of Gambia"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Latest Match Results — Who Won?",
+      "id": "latest-results"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Vidarbha vs Madhya Pradesh (Group A, ODI): Vidarbha won by 77 runs — VID: 277/9 (49.6 ov) | MP: 200/10 (41.6 ov)",
+        "Saurashtra vs Gujarat (Group B, ODI): Gujarat won by 3 wkts — SAUR: 286/9 (49.6 ov) | GUJ: 290/7 (44.1 ov)",
+        "Delhi vs Punjab (Group C, ODI): Punjab won by 5 wkts — DEL: 325/9 (49.6 ov) | PUN: 329/5 (48.4 ov)",
+        "Maharashtra vs Rajasthan (Group C, ODI): Maharashtra won by 81 runs — MAH: 338/6 (49.6 ov) | RAJ: 257/10 (48.4 ov)",
+        "Railways vs Andhra (Group A, ODI): Andhra won by 6 wkts — RLYS: 282/8 (49.6 ov) | AP: 285/4 (47.6 ov)",
+        "Bihar vs Baroda (Group A, ODI): Baroda won by 6 wkts — BIH: 183/10 (40.3 ov) | BRD: 186/4 (23.3 ov)",
+        "Hyderabad vs Services (Group B, ODI): Hyderabad won by 148 runs — HYD: 358/7 (49.6 ov) | SER: 210/10 (48.6 ov)",
+        "Himachal Pradesh vs Chandigarh (Group C, ODI): Himachal Pradesh won by 4 runs — HP: 242/10 (48.6 ov) | CDG: 238/5 (42.6 ov)"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Record-Breaking Performances",
+      "id": "records"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Carse recalled and in contention for first Test — Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in c",
+        "Test Match Special Podcast — Michael Vaughan reacts after England win and Cameron Bancroft breaks his silence.",
+        "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Top Cricket Headlines",
+      "id": "headlines"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Baker becomes IPL's most expensive England player & Stokes returns",
+        "Injuries decimate Australia & NZ for second Test",
+        "India v Sri Lanka - second ODI scorecard",
+        "Stokes makes Strikers debut in win over Thunder - Big Bash scorecard",
+        "Root 'grateful' for grandfather's influence"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}

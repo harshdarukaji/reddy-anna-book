@@ -1,0 +1,83 @@
+{
+  "slug": "cricket-result-del-vs-pun-2026-12-16",
+  "title": "Punjab won by 5 wkts | Group C Cricket News",
+  "description": "Delhi vs Punjab result: Punjab won by 5 wkts. Scores, player of the match, and pitch report.",
+  "excerpt": "Punjab won by 5 wkts — DEL: 325/9 (49.6 ov) | PUN: 329/5 (48.4 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Delhi vs Punjab result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Delhi vs Punjab cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Delhi vs Punjab (Group C, ODI) — Punjab won by 5 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Delhi",
+          "325/9 (49.6 ov)"
+        ],
+        [
+          "Punjab",
+          "329/5 (48.4 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Punjab won by 5 wkts."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Punjab chose bowling."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "Hard, even surface — good for batters and fast bowlers; long boundaries."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
