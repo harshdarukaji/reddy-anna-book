@@ -1,0 +1,196 @@
+{
+  "slug": "cricket-daily-digest-2026-12-20",
+  "title": "Cricket Daily Digest — Sunday, 20 December 2026 | Match Previews & Results",
+  "description": "Daily cricket digest: upcoming 36+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+  "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Sunday, 20 December 2026.",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "cricket daily digest",
+    "upcoming cricket matches",
+    "cricket results today"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "readingTime": 7,
+  "source": "Cricbuzz + BBC Sport",
+  "image": "/images/blog/cricket-news.jpg",
+  "imageAlt": "Cricket daily digest 2026-12-20 — match previews and results",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Your complete cricket briefing for Sunday, 20 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+    },
+    {
+      "type": "h2",
+      "text": "Upcoming Cricket Matches",
+      "id": "upcoming-matches"
+    },
+    {
+      "type": "p",
+      "text": "Fixtures scheduled in the coming days across international and league cricket:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Date (IST)",
+        "Match",
+        "Format",
+        "Venue",
+        "Series"
+      ],
+      "rows": [
+        [
+          "Sun, 20 Dec, 2026, 12:30 pm",
+          "Mpumalanga Rhinos vs Limpopo",
+          "ODI",
+          "Mpumalanga",
+          "CSA Provincial One-Day Challenge Divisio"
+        ],
+        [
+          "Sun, 20 Dec, 2026, 1:30 pm",
+          "Border vs Eastern Storm",
+          "ODI",
+          "East London",
+          "CSA Provincial One-Day Challenge Divisio"
+        ],
+        [
+          "Sun, 20 Dec, 2026, 1:30 pm",
+          "Northern Cape vs KwaZulu-Natal Inland Tuskers",
+          "ODI",
+          "Kimberley",
+          "CSA Provincial One-Day Challenge Divisio"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 8:45 am",
+          "Nepal vs Kuwait",
+          "ODI",
+          "Kirtipur",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 8:45 am",
+          "Canada vs Uganda",
+          "ODI",
+          "Kathmandu",
+          "ICC Cricket World Cup Qualifier Play-off"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 8:45 am",
+          "Uttar Pradesh vs Odisha",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 8:45 am",
+          "Puducherry vs Bengal",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 8:45 am",
+          "Tripura vs Assam",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 8:45 am",
+          "Karnataka vs Kerala",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 9:00 am",
+          "Railways vs Vidarbha",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 9:00 am",
+          "Madhya Pradesh vs Bihar",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Mon, 21 Dec, 2026, 9:00 am",
+          "Tamil Nadu vs Andhra",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Latest Match Results — Who Won?",
+      "id": "latest-results"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sri Lanka vs India (3rd ODI, ODI): India won by 9 wkts — SL: 311/5 (49.6 ov) | IND: 314/1 (47.2 ov)",
+        "Tamil Nadu vs Madhya Pradesh (Group A, ODI): Tamil Nadu won by 21 runs — TN: 331/5 (49.6 ov) | MP: 310/8 (49.6 ov)",
+        "Andhra vs Bihar (Group A, ODI): Andhra won by 89 runs — AP: 375/5 (49.6 ov) | BIH: 286/10 (45.3 ov)",
+        "Gujarat vs Hyderabad (Group B, ODI): Gujarat won by 24 runs — GUJ: 289/10 (49.5 ov) | HYD: 265/10 (47.3 ov)",
+        "Maharashtra vs Punjab (Group C, ODI): Punjab won by 5 wkts — MAH: 314/8 (49.6 ov) | PUN: 315/5 (48.1 ov)",
+        "Baroda vs Railways (Group A, ODI): Baroda won by 46 runs — BRD: 293/6 (49.6 ov) | RLYS: 247/10 (48.3 ov)",
+        "Services vs Saurashtra (Group B, ODI): Services won by 1 run — SER: 334/7 (49.6 ov) | SAUR: 333/7 (49.6 ov)",
+        "Jharkhand vs Mumbai (Group B, ODI): Mumbai won by 7 wkts — JHKD: 221/10 (46.1 ov) | MUM: 223/3 (31.4 ov)"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Record-Breaking Performances",
+      "id": "records"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Emotional Root leads England before Ackerman ton — Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa,",
+        "New Zealand lead despite another Head century — Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of t",
+        "How debutant Tribe seized the day in the Bullring — In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test ",
+        "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Top Cricket Headlines",
+      "id": "headlines"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Brook defended after ugly dismissal in first Test",
+        "Test Match Special Podcast",
+        "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
+        "A day later, England show glimpses of new era",
+        "Sixers beat Thunder in Sydney derby - Big Bash scorecard"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
