@@ -1,0 +1,92 @@
+{
+  "slug": "cricket-result-mp-vs-bih-2026-12-21",
+  "title": "Madhya Pradesh won by 124 runs | Group A Cricket News",
+  "description": "Madhya Pradesh vs Bihar result: Madhya Pradesh won by 124 runs. Scores, player of the match, and pitch report.",
+  "excerpt": "Madhya Pradesh won by 124 runs — MP: 338/8 (49.6 ov) | BIH: 214/10 (44.6 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Madhya Pradesh vs Bihar result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Madhya Pradesh vs Bihar cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Madhya Pradesh vs Bihar (Group A, ODI) — Madhya Pradesh won by 124 runs. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Madhya Pradesh",
+          "338/8 (49.6 ov)"
+        ],
+        [
+          "Bihar",
+          "214/10 (44.6 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Madhya Pradesh won by 124 runs."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Bihar chose bowling."
+    },
+    {
+      "type": "h2",
+      "text": "Player of the Match",
+      "id": "player-of-match"
+    },
+    {
+      "type": "p",
+      "text": "Yash Dubey delivered a match-winning performance."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
