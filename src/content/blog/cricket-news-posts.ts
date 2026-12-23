@@ -3,6 +3,954 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2026-12-23",
+    "title": "Cricket Daily Digest — Wednesday, 23 December 2026 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 25+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Wednesday, 23 December 2026.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2026-12-23 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Wednesday, 23 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Thu, 24 Dec, 2026, 8:45 am",
+            "Karnataka vs Puducherry",
+            "ODI",
+            "Ranchi",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 8:45 am",
+            "Tripura vs Odisha",
+            "ODI",
+            "Ranchi",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 8:45 am",
+            "Bengal vs Kerala",
+            "ODI",
+            "Ranchi",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 8:45 am",
+            "Uttar Pradesh vs Assam",
+            "ODI",
+            "Ranchi",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Himachal Pradesh vs Rajasthan",
+            "ODI",
+            "Ahmedabad",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Delhi vs Chhattisgarh",
+            "ODI",
+            "Ahmedabad",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Goa vs Maharashtra",
+            "ODI",
+            "Ahmedabad",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Punjab vs Chandigarh",
+            "ODI",
+            "Ahmedabad",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Uttarakhand vs Bihar",
+            "ODI",
+            "Rajkot",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Andhra vs Vidarbha",
+            "ODI",
+            "Rajkot",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Madhya Pradesh vs Baroda",
+            "ODI",
+            "Rajkot",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Thu, 24 Dec, 2026, 9:00 am",
+            "Railways vs Tamil Nadu",
+            "ODI",
+            "Rajkot",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Madhya Pradesh vs Bihar (Group A, ODI): Madhya Pradesh won by 124 runs — MP: 338/8 (49.6 ov) | BIH: 214/10 (44.6 ov)",
+          "Jammu and Kashmir vs Hyderabad (Group B, ODI): Hyderabad won by 2 wkts — JK: 321/10 (49.6 ov) | HYD: 322/8 (47.2 ov)",
+          "Gujarat vs Haryana (Group B, ODI): Haryana won by 7 wkts — GUJ: 174/10 (45.1 ov) | HAR: 175/3 (18.5 ov)",
+          "Delhi vs Chandigarh (Group C, ODI): Delhi won by 86 runs — DEL: 415/9 (49.6 ov) | CDG: 329/6 (49.6 ov)",
+          "Tamil Nadu vs Andhra (Group A, ODI): Tamil Nadu won by 119 runs — TN: 357/5 (49.6 ov) | AP: 238/10 (41.1 ov)",
+          "Services vs Jharkhand (Group B, ODI): Jharkhand won by 7 wkts — SER: 319/8 (49.6 ov) | JHKD: 320/3 (46.6 ov)",
+          "Punjab vs Chhattisgarh (Group C, ODI): Punjab won by 131 runs — PUN: 359/5 (49.6 ov) | CG: 228/10 (42.6 ov)",
+          "Maharashtra vs Himachal Pradesh (Group C, ODI): Himachal Pradesh won by 7 wkts — MAH: 268/9 (49.6 ov) | HP: 272/3 (45.6 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Catchin' Sachin - predicting when Root might break run-scoring record — With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England cap",
+          "Fraser-McGurk hits fastest BBL century off 32 balls — Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixer",
+          "Who averages the most runs per Test in men's cricket? — A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "With Smith set to return, what are England's options?",
+          "Lyon overlooked again as Australia call up Murphy",
+          "India race to victory against Sri Lanka - first T20 scorecard",
+          "Test Match Special Podcast",
+          "Stokes named Kolkata Knight Riders captain"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-23-catchin-sachin-predicting-when-root-might-break-ru",
+    "title": "Catchin' Sachin - predicting when Root might break run-scoring record | Cricket News",
+    "description": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring re",
+    "excerpt": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring re",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Catchin' Sachin - predicting when Root might break run-scoring record",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Catchin' Sachin - predicting when Root might break run-scoring record. With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record."
+      },
+      {
+        "type": "p",
+        "text": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-23-fraser-mcgurk-hits-fastest-bbl-century-off-32-ball",
+    "title": "Fraser-McGurk hits fastest BBL century off 32 balls | Cricket News",
+    "description": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+    "excerpt": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Fraser-McGurk hits fastest BBL century off 32 balls",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Fraser-McGurk hits fastest BBL century off 32 balls. Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League."
+      },
+      {
+        "type": "p",
+        "text": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-23-india-race-to-victory-against-sri-lanka-first-t20-",
+    "title": "India race to victory against Sri Lanka - first T20 scorecard | Cricket News",
+    "description": "Latest scorecard as India face Sri Lanka in the first T20 International in Rajkot.",
+    "excerpt": "Latest scorecard as India face Sri Lanka in the first T20 International in Rajkot.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237265?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: India race to victory against Sri Lanka - first T20 scorecard",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: India race to victory against Sri Lanka - first T20 scorecard. Latest scorecard as India face Sri Lanka in the first T20 International in Rajkot."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-23-lyon-overlooked-again-as-australia-call-up-murphy",
+    "title": "Lyon overlooked again as Australia call up Murphy | Cricket News",
+    "description": "Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.",
+    "excerpt": "Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Lyon overlooked again as Australia call up Murphy",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Lyon overlooked again as Australia call up Murphy. Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-23-who-averages-the-most-runs-per-test-in-men-s-crick",
+    "title": "Who averages the most runs per Test in men's cricket? | Cricket News",
+    "description": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+    "excerpt": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Who averages the most runs per Test in men's cricket?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Who averages the most runs per Test in men's cricket?. A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match."
+      },
+      {
+        "type": "p",
+        "text": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-23-with-smith-set-to-return-what-are-england-s-option",
+    "title": "With Smith set to return, what are England's options? | Cricket News",
+    "description": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+    "excerpt": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: With Smith set to return, what are England's options?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: With Smith set to return, what are England's options?. With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-ben-vs-ker-2026-12-24",
+    "title": "Bengal vs Kerala Preview — Pitch, Weather & Lineup | Group D",
+    "description": "Bengal vs Kerala preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Thu, 24 Dec, 2026, 8:45 am.",
+    "excerpt": "Bengal vs Kerala — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Overcast · High 25°C / Low 13°C · Rain: 0 mm · Wind: up to 10 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Bengal vs Kerala",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Bengal vs Kerala cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Bengal face Kerala in Group D (ODI) on Thu, 24 Dec, 2026, 8:45 am at JSCA Oval Ground Ranchi. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Bengal vs Kerala"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 24 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "JSCA Oval Ground Ranchi"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 24, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 25°C / Low 13°C · Rain: 0 mm · Wind: up to 10 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-kar-vs-pdc-2026-12-24",
+    "title": "Karnataka vs Puducherry Preview — Pitch, Weather & Lineup | Group D",
+    "description": "Karnataka vs Puducherry preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Thu, 24 Dec, 2026, 8:45 am.",
+    "excerpt": "Karnataka vs Puducherry — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Overcast · High 25°C / Low 14°C · Rain: 0 mm · Wind: up to 10 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Karnataka vs Puducherry",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Karnataka vs Puducherry cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Karnataka face Puducherry in Group D (ODI) on Thu, 24 Dec, 2026, 8:45 am at Taurian World School Ground Ranchi. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Karnataka vs Puducherry"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 24 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "Taurian World School Ground Ranchi"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 24, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 25°C / Low 14°C · Rain: 0 mm · Wind: up to 10 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-tri-vs-odsa-2026-12-24",
+    "title": "Tripura vs Odisha Preview — Pitch, Weather & Lineup | Group D",
+    "description": "Tripura vs Odisha preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Thu, 24 Dec, 2026, 8:45 am.",
+    "excerpt": "Tripura vs Odisha — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Overcast · High 25°C / Low 13°C · Rain: 0 mm · Wind: up to 10 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Tripura vs Odisha",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Tripura vs Odisha cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Tripura face Odisha in Group D (ODI) on Thu, 24 Dec, 2026, 8:45 am at JSCA International Stadium Complex Ranchi. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Tripura vs Odisha"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 24 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "JSCA International Stadium Complex Ranchi"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 24, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 25°C / Low 13°C · Rain: 0 mm · Wind: up to 10 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-up-vs-asm-2026-12-24",
+    "title": "Uttar Pradesh vs Assam Preview — Pitch, Weather & Lineup | Group D",
+    "description": "Uttar Pradesh vs Assam preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Thu, 24 Dec, 2026, 8:45 am.",
+    "excerpt": "Uttar Pradesh vs Assam — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Overcast · High 25°C / Low 13°C · Rain: 0 mm · Wind: up to 11 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Uttar Pradesh vs Assam",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Uttar Pradesh vs Assam cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Uttar Pradesh face Assam in Group D (ODI) on Thu, 24 Dec, 2026, 8:45 am at Usha Martin Ground Ranchi. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Uttar Pradesh vs Assam"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 24 Dec, 2026, 8:45 am"
+          ],
+          [
+            "Venue",
+            "Usha Martin Ground Ranchi"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 24, 03:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 25°C / Low 13°C · Rain: 0 mm · Wind: up to 11 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-22",
     "title": "Cricket Daily Digest — Tuesday, 22 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 8+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
