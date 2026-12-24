@@ -1,0 +1,92 @@
+{
+  "slug": "cricket-result-ser-vs-jhkd-2026-12-21",
+  "title": "Jharkhand won by 7 wkts | Group B Cricket News",
+  "description": "Services vs Jharkhand result: Jharkhand won by 7 wkts. Scores, player of the match, and pitch report.",
+  "excerpt": "Jharkhand won by 7 wkts — SER: 319/8 (49.6 ov) | JHKD: 320/3 (46.6 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Services vs Jharkhand result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Services vs Jharkhand cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Services vs Jharkhand (Group B, ODI) — Jharkhand won by 7 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Services",
+          "319/8 (49.6 ov)"
+        ],
+        [
+          "Jharkhand",
+          "320/3 (46.6 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Jharkhand won by 7 wkts."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Jharkhand chose bowling."
+    },
+    {
+      "type": "h2",
+      "text": "Player of the Match",
+      "id": "player-of-match"
+    },
+    {
+      "type": "p",
+      "text": "Utkarsh Singh delivered a match-winning performance."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}

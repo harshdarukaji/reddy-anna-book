@@ -1,0 +1,92 @@
+{
+  "slug": "cricket-result-pun-vs-cg-2026-12-21",
+  "title": "Punjab won by 131 runs | Group C Cricket News",
+  "description": "Punjab vs Chhattisgarh result: Punjab won by 131 runs. Scores, player of the match, and pitch report.",
+  "excerpt": "Punjab won by 131 runs — PUN: 359/5 (49.6 ov) | CG: 228/10 (42.6 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Punjab vs Chhattisgarh result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Punjab vs Chhattisgarh cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Punjab vs Chhattisgarh (Group C, ODI) — Punjab won by 131 runs. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Punjab",
+          "359/5 (49.6 ov)"
+        ],
+        [
+          "Chhattisgarh",
+          "228/10 (42.6 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Punjab won by 131 runs."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Punjab chose batting."
+    },
+    {
+      "type": "h2",
+      "text": "Player of the Match",
+      "id": "player-of-match"
+    },
+    {
+      "type": "p",
+      "text": "Anmolpreet Singh delivered a match-winning performance."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "Hard, even surface — good for batters and fast bowlers; long boundaries."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
