@@ -1,0 +1,92 @@
+{
+  "slug": "cricket-result-jhkd-vs-guj-2026-12-24",
+  "title": "Jharkhand won by 3 runs | Group B Cricket News",
+  "description": "Jharkhand vs Gujarat result: Jharkhand won by 3 runs. Scores, player of the match, and pitch report.",
+  "excerpt": "Jharkhand won by 3 runs — JHKD: 310/8 (49.6 ov) | GUJ: 307/9 (49.6 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Jharkhand vs Gujarat result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Jharkhand vs Gujarat cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Jharkhand vs Gujarat (Group B, ODI) — Jharkhand won by 3 runs. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Jharkhand",
+          "310/8 (49.6 ov)"
+        ],
+        [
+          "Gujarat",
+          "307/9 (49.6 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Jharkhand won by 3 runs."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Gujarat chose bowling."
+    },
+    {
+      "type": "h2",
+      "text": "Player of the Match",
+      "id": "player-of-match"
+    },
+    {
+      "type": "p",
+      "text": "Utkarsh Singh delivered a match-winning performance."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "High-scoring belter with good carry; dew makes chasing easier."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
