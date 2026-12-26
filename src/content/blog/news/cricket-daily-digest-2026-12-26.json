@@ -1,0 +1,196 @@
+{
+  "slug": "cricket-daily-digest-2026-12-26",
+  "title": "Cricket Daily Digest — Saturday, 26 December 2026 | Match Previews & Results",
+  "description": "Daily cricket digest: upcoming 26+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+  "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Saturday, 26 December 2026.",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "cricket daily digest",
+    "upcoming cricket matches",
+    "cricket results today"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readingTime": 7,
+  "source": "Cricbuzz + BBC Sport",
+  "image": "/images/blog/cricket-news.jpg",
+  "imageAlt": "Cricket daily digest 2026-12-26 — match previews and results",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Your complete cricket briefing for Saturday, 26 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+    },
+    {
+      "type": "h2",
+      "text": "Upcoming Cricket Matches",
+      "id": "upcoming-matches"
+    },
+    {
+      "type": "p",
+      "text": "Fixtures scheduled in the coming days across international and league cricket:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Date (IST)",
+        "Match",
+        "Format",
+        "Venue",
+        "Series"
+      ],
+      "rows": [
+        [
+          "Sat, 26 Dec, 2026, 1:30 pm",
+          "South Africa vs England",
+          "TEST",
+          "Centurion",
+          "SA v ENG 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 8:45 am",
+          "Puducherry vs Assam",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 8:45 am",
+          "Kerala vs Odisha",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 8:45 am",
+          "Tripura vs Bengal",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 8:45 am",
+          "Karnataka vs Uttar Pradesh",
+          "ODI",
+          "Ranchi",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 9:00 am",
+          "Tamil Nadu vs Baroda",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 9:00 am",
+          "Vidarbha vs Bihar",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 9:00 am",
+          "Uttarakhand vs Andhra",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 9:00 am",
+          "Railways vs Madhya Pradesh",
+          "ODI",
+          "Rajkot",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 9:00 am",
+          "Saurashtra vs Haryana",
+          "ODI",
+          "Bengaluru",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 9:00 am",
+          "Hyderabad vs Jharkhand",
+          "ODI",
+          "Alur",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ],
+        [
+          "Sun, 27 Dec, 2026, 9:00 am",
+          "Gujarat vs Mumbai",
+          "ODI",
+          "Alur",
+          "Vijay Hazare Trophy Elite 2026-27"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Latest Match Results — Who Won?",
+      "id": "latest-results"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Bihar vs Uttarakhand (Group A, ODI): Uttarakhand won by 7 wkts — BIH: 151/10 (41.5 ov) | UTK: 155/3 (29.5 ov)",
+        "Tamil Nadu vs Railways (Group A, ODI): Tamil Nadu won by 21 runs — TN: 286/5 (49.6 ov) | RLYS: 265/8 (49.6 ov)",
+        "Services vs Haryana (Group B, ODI): Services won by 80 runs — SER: 367/8 (49.6 ov) | HAR: 287/10 (40.5 ov)",
+        "Delhi vs Chhattisgarh (Group C, ODI): Chhattisgarh won by 2 wkts — DEL: 371/9 (49.6 ov) | CG: 372/8 (48.5 ov)",
+        "Andhra vs Vidarbha (Group A, ODI): Andhra won by 1 run — AP: 287/8 (49.6 ov) | VID: 286/9 (49.6 ov)",
+        "Jharkhand vs Gujarat (Group B, ODI): Jharkhand won by 3 runs — JHKD: 310/8 (49.6 ov) | GUJ: 307/9 (49.6 ov)",
+        "Jammu and Kashmir vs Saurashtra (Group B, ODI): Saurashtra won by 6 wkts — JK: 290/8 (49.6 ov) | SAUR: 294/4 (48.2 ov)",
+        "Goa vs Maharashtra (Group C, ODI): Goa won by 4 runs — GOA: 265/10 (49.4 ov) | MAH: 261/10 (49.6 ov)"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Record-Breaking Performances",
+      "id": "records"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Catchin' Sachin - predicting when Root might break run-scoring record — With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England cap",
+        "Fraser-McGurk hits fastest BBL century off 32 balls — Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixer",
+        "Who averages the most runs per Test in men's cricket? — A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+        "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Top Cricket Headlines",
+      "id": "headlines"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Tribe out of tour after Christmas Eve eye surgery",
+        "When England's players held a Christmas panto",
+        "BBC Sport's big cricket quiz of the year",
+        "India beat Sri Lanka to win T20 series - scorecard",
+        "D'Oliveira and Waite sign new Worcestershire deals"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
