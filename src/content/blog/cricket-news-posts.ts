@@ -3,6 +3,1010 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2026-12-27",
+    "title": "Cricket Daily Digest — Sunday, 27 December 2026 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 7+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Sunday, 27 December 2026.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2026-12-27 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Sunday, 27 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Sun, 27 Dec, 2026, 1:30 pm",
+            "Boland vs Western Province",
+            "TEST",
+            "Paarl",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Sun, 27 Dec, 2026, 1:30 pm",
+            "Knights vs Titans",
+            "TEST",
+            "Bloemfontein",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Sun, 27 Dec, 2026, 1:30 pm",
+            "North West - Eastvaal Renault Dragons vs Dolphins",
+            "TEST",
+            "Potchefstroom",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Sun, 27 Dec, 2026, 1:45 pm",
+            "Sydney Thunder vs Melbourne Renegades",
+            "T20",
+            "Sydney",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Sun, 27 Dec, 2026, 7:00 pm",
+            "India vs Sri Lanka",
+            "T20",
+            "Pune",
+            "India v Sri Lanka"
+          ],
+          [
+            "Sun, 27 Dec, 2026, 7:00 pm",
+            "Gujarat Badgers vs Mumbai Royals",
+            "T20",
+            "Bengaluru",
+            "Indian Softball Cricket League 2026"
+          ],
+          [
+            "Sun, 27 Dec, 2026, 9:00 pm",
+            "WB Maa Dugga Warriors vs Rajasthani Yodhas",
+            "T20",
+            "Bengaluru",
+            "Indian Softball Cricket League 2026"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Services vs Haryana (Group B, ODI): Services won by 80 runs — SER: 367/8 (49.6 ov) | HAR: 287/10 (40.5 ov)",
+          "Delhi vs Chhattisgarh (Group C, ODI): Chhattisgarh won by 2 wkts — DEL: 371/9 (49.6 ov) | CG: 372/8 (48.5 ov)",
+          "Andhra vs Vidarbha (Group A, ODI): Andhra won by 1 run — AP: 287/8 (49.6 ov) | VID: 286/9 (49.6 ov)",
+          "Jharkhand vs Gujarat (Group B, ODI): Jharkhand won by 3 runs — JHKD: 310/8 (49.6 ov) | GUJ: 307/9 (49.6 ov)",
+          "Jammu and Kashmir vs Saurashtra (Group B, ODI): Saurashtra won by 6 wkts — JK: 290/8 (49.6 ov) | SAUR: 294/4 (48.2 ov)",
+          "Goa vs Maharashtra (Group C, ODI): Goa won by 4 runs — GOA: 265/10 (49.4 ov) | MAH: 261/10 (49.6 ov)",
+          "Madhya Pradesh vs Baroda (Group A, ODI): Madhya Pradesh won by 38 runs — MP: 317/9 (49.6 ov) | BRD: 279/10 (49.3 ov)",
+          "Hyderabad vs Mumbai (Group B, ODI): Mumbai won by 7 wkts — HYD: 230/10 (48.1 ov) | MUM: 233/3 (36.6 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Fraser-McGurk hits fastest BBL century off 32 balls — Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixer",
+          "Who averages the most runs per Test in men's cricket? — A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Boundary pegs removed after injury to Root",
+          "Bavuma battles before England dismiss SA for 247",
+          "Test Match Special Podcast",
+          "Chohan taken to hospital after collision with team-mate",
+          "Melbourne Stars defeat Perth Scorchers by 31 runs - Big Bash scorecard"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-27-bavuma-battles-before-england-dismiss-sa-for-247",
+    "title": "Bavuma battles before England dismiss SA for 247 | Cricket News",
+    "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+    "excerpt": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Bavuma battles before England dismiss SA for 247",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Bavuma battles before England dismiss SA for 247. England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-27-boundary-pegs-removed-after-injury-to-root",
+    "title": "Boundary pegs removed after injury to Root | Cricket News",
+    "description": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
+    "excerpt": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Boundary pegs removed after injury to Root",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Boundary pegs removed after injury to Root. Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-27-fraser-mcgurk-hits-fastest-bbl-century-off-32-ball",
+    "title": "Fraser-McGurk hits fastest BBL century off 32 balls | Cricket News",
+    "description": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+    "excerpt": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Fraser-McGurk hits fastest BBL century off 32 balls",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Fraser-McGurk hits fastest BBL century off 32 balls. Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League."
+      },
+      {
+        "type": "p",
+        "text": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-27-test-match-special-podcast",
+    "title": "Test Match Special Podcast | Cricket News",
+    "description": "England bowling coach Eric Simons looks back on the first day of the Test at Centurion.",
+    "excerpt": "England bowling coach Eric Simons looks back on the first day of the Test at Centurion.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Test Match Special Podcast",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Test Match Special Podcast. England bowling coach Eric Simons looks back on the first day of the Test at Centurion."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-27-which-england-player-has-had-the-most-test-team-ma",
+    "title": "Which England player has had the most Test team-mates? | Cricket News",
+    "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Which England player has had the most Test team-mates?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Which England player has had the most Test team-mates?. BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "p",
+        "text": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-27-who-averages-the-most-runs-per-test-in-men-s-crick",
+    "title": "Who averages the most runs per Test in men's cricket? | Cricket News",
+    "description": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+    "excerpt": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Who averages the most runs per Test in men's cricket?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Who averages the most runs per Test in men's cricket?. A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match."
+      },
+      {
+        "type": "p",
+        "text": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-del-vs-cg-2026-12-24",
+    "title": "Chhattisgarh won by 2 wkts | Group C Cricket News",
+    "description": "Delhi vs Chhattisgarh result: Chhattisgarh won by 2 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Chhattisgarh won by 2 wkts — DEL: 371/9 (49.6 ov) | CG: 372/8 (48.5 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Delhi vs Chhattisgarh result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Delhi vs Chhattisgarh cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Delhi vs Chhattisgarh (Group C, ODI) — Chhattisgarh won by 2 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Delhi",
+            "371/9 (49.6 ov)"
+          ],
+          [
+            "Chhattisgarh",
+            "372/8 (48.5 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Chhattisgarh won by 2 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Chhattisgarh chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Ajay Jadav Mandal delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Hard, even surface — good for batters and fast bowlers; long boundaries."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-bol-vs-wpr-2026-12-27",
+    "title": "Boland vs Western Province Preview — Pitch, Weather & Lineup | 26th Match",
+    "description": "Boland vs Western Province preview with pitch report, weather forecast, probable lineups, and betting insights for TEST on Sun, 27 Dec, 2026, 1:30 pm.",
+    "excerpt": "Boland vs Western Province — pitch: Standard TEST surface expected. Conditions will be clearer at the toss — monitor team selection and … Weather: Overcast · High 36°C / Low 16°C · Rain: 0 mm · Wind: up to 16 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Boland vs Western Province",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Boland vs Western Province cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Boland face Western Province in 26th Match (TEST) on Sun, 27 Dec, 2026, 1:30 pm at Boland Park Paarl. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Boland vs Western Province"
+          ],
+          [
+            "Format",
+            "TEST"
+          ],
+          [
+            "Series",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 27 Dec, 2026, 1:30 pm"
+          ],
+          [
+            "Venue",
+            "Boland Park Paarl"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 27, 08:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard TEST surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 300–400 runs per innings typical."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 36°C / Low 16°C · Rain: 0 mm · Wind: up to 16 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-kng-vs-tit-2026-12-27",
+    "title": "Knights vs Titans Preview — Pitch, Weather & Lineup | 27th Match",
+    "description": "Knights vs Titans preview with pitch report, weather forecast, probable lineups, and betting insights for TEST on Sun, 27 Dec, 2026, 1:30 pm.",
+    "excerpt": "Knights vs Titans — pitch: Standard TEST surface expected. Conditions will be clearer at the toss — monitor team selection and … Weather: Drizzle · High 34°C / Low 18°C · Rain: 0.7 mm · Wind: up to 19 km/h. Light rain …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Knights vs Titans",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Knights vs Titans cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Knights face Titans in 27th Match (TEST) on Sun, 27 Dec, 2026, 1:30 pm at Mangaung Oval Bloemfontein. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Knights vs Titans"
+          ],
+          [
+            "Format",
+            "TEST"
+          ],
+          [
+            "Series",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 27 Dec, 2026, 1:30 pm"
+          ],
+          [
+            "Venue",
+            "Mangaung Oval Bloemfontein"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 27, 08:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard TEST surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 300–400 runs per innings typical."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Drizzle · High 34°C / Low 18°C · Rain: 0.7 mm · Wind: up to 19 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-nwest-vs-dol-2026-12-27",
+    "title": "North West - Eastvaal Renault Dragons vs Dolphins Preview — Pitch, Weather & Lineup | 28th Match",
+    "description": "North West - Eastvaal Renault Dragons vs Dolphins preview with pitch report, weather forecast, probable lineups, and betting insights for TEST on Sun, 27 Dec, 2026, 1:30 pm.",
+    "excerpt": "North West - Eastvaal Renault Dragons vs Dolphins — pitch: Standard TEST surface expected. Conditions will be clearer at the toss — monitor team selection and … Weather: Overcast · High 31°C / Low 19°C · Rain: 0 mm · Wind: up to 21 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "North West - Eastvaal Renault Dragons vs Dolphins",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "North West - Eastvaal Renault Dragons vs Dolphins cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: North West - Eastvaal Renault Dragons face Dolphins in 28th Match (TEST) on Sun, 27 Dec, 2026, 1:30 pm at Senwes Park Potchefstroom. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "North West - Eastvaal Renault Dragons vs Dolphins"
+          ],
+          [
+            "Format",
+            "TEST"
+          ],
+          [
+            "Series",
+            "CSA Four-Day Series Division One 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 27 Dec, 2026, 1:30 pm"
+          ],
+          [
+            "Venue",
+            "Senwes Park Potchefstroom"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 27, 08:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard TEST surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 300–400 runs per innings typical."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 31°C / Low 19°C · Rain: 0 mm · Wind: up to 21 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-syt-vs-mlr-2026-12-27",
+    "title": "Sydney Thunder vs Melbourne Renegades Preview — Pitch, Weather & Lineup | 14th Match",
+    "description": "Sydney Thunder vs Melbourne Renegades preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Sun, 27 Dec, 2026, 1:45 pm.",
+    "excerpt": "Sydney Thunder vs Melbourne Renegades — pitch: Pace and bounce typical of Australian wickets; good carry for fast bowlers.… Weather: Light drizzle · High 29°C / Low 16°C · Rain: 1.3 mm · Wind: up to 14 km/h. Light…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Sydney Thunder vs Melbourne Renegades",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Sydney Thunder vs Melbourne Renegades cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Sydney Thunder face Melbourne Renegades in 14th Match (T20) on Sun, 27 Dec, 2026, 1:45 pm at Sydney Showground Stadium Sydney. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Sydney Thunder vs Melbourne Renegades"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sun, 27 Dec, 2026, 1:45 pm"
+          ],
+          [
+            "Venue",
+            "Sydney Showground Stadium Sydney"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 27, 08:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Pace and bounce typical of Australian wickets; good carry for fast bowlers."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 260–290 (ODI)."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 29°C / Low 16°C · Rain: 1.3 mm · Wind: up to 14 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-26",
     "title": "Cricket Daily Digest — Saturday, 26 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 26+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",

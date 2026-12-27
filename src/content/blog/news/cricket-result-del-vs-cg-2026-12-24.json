@@ -1,0 +1,92 @@
+{
+  "slug": "cricket-result-del-vs-cg-2026-12-24",
+  "title": "Chhattisgarh won by 2 wkts | Group C Cricket News",
+  "description": "Delhi vs Chhattisgarh result: Chhattisgarh won by 2 wkts. Scores, player of the match, and pitch report.",
+  "excerpt": "Chhattisgarh won by 2 wkts — DEL: 371/9 (49.6 ov) | CG: 372/8 (48.5 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Delhi vs Chhattisgarh result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Delhi vs Chhattisgarh cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Delhi vs Chhattisgarh (Group C, ODI) — Chhattisgarh won by 2 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Delhi",
+          "371/9 (49.6 ov)"
+        ],
+        [
+          "Chhattisgarh",
+          "372/8 (48.5 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Chhattisgarh won by 2 wkts."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Chhattisgarh chose bowling."
+    },
+    {
+      "type": "h2",
+      "text": "Player of the Match",
+      "id": "player-of-match"
+    },
+    {
+      "type": "p",
+      "text": "Ajay Jadav Mandal delivered a match-winning performance."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "Hard, even surface — good for batters and fast bowlers; long boundaries."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
