@@ -1,0 +1,92 @@
+{
+  "slug": "cricket-result-cdg-vs-mah-2026-12-27",
+  "title": "Maharashtra won by 3 wkts | Group C Cricket News",
+  "description": "Chandigarh vs Maharashtra result: Maharashtra won by 3 wkts. Scores, player of the match, and pitch report.",
+  "excerpt": "Maharashtra won by 3 wkts — CDG: 283/7 (49.6 ov) | MAH: 284/7 (48.6 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Chandigarh vs Maharashtra result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Chandigarh vs Maharashtra cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Chandigarh vs Maharashtra (Group C, ODI) — Maharashtra won by 3 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Chandigarh",
+          "283/7 (49.6 ov)"
+        ],
+        [
+          "Maharashtra",
+          "284/7 (48.6 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Maharashtra won by 3 wkts."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Maharashtra chose bowling."
+    },
+    {
+      "type": "h2",
+      "text": "Player of the Match",
+      "id": "player-of-match"
+    },
+    {
+      "type": "p",
+      "text": "Ruturaj Gaikwad delivered a match-winning performance."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "Hard, even surface — good for batters and fast bowlers; long boundaries."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
