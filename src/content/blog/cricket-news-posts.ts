@@ -3,6 +3,963 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2026-12-29",
+    "title": "Cricket Daily Digest — Tuesday, 29 December 2026 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 8+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Tuesday, 29 December 2026.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2026-12-29 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Tuesday, 29 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Tue, 29 Dec, 2026, 9:30 pm",
+            "South Africa Women vs India Women",
+            "T20",
+            "Potchefstroom",
+            "India Women tour of South Africa, 2026"
+          ],
+          [
+            "Wed, 30 Dec, 2026, 7:00 am",
+            "Indonesia Women vs Philippines Women",
+            "T20",
+            "Bali",
+            "Philippines Women tour of Indonesia, 202"
+          ],
+          [
+            "Wed, 30 Dec, 2026, 11:30 am",
+            "Indonesia Women vs Philippines Women",
+            "T20",
+            "Bali",
+            "Philippines Women tour of Indonesia, 202"
+          ],
+          [
+            "Tue, 29 Dec, 2026, 1:45 pm",
+            "Melbourne Stars vs Hobart Hurricanes",
+            "T20",
+            "Hobart",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Tue, 29 Dec, 2026, 7:00 pm",
+            "Maharashtra Super Strikers vs Gujarat Badgers",
+            "T20",
+            "Bengaluru",
+            "Indian Softball Cricket League 2026"
+          ],
+          [
+            "Wed, 30 Dec, 2026, 8:15 am",
+            "Canterbury vs Auckland",
+            "T20",
+            "Christchurch",
+            "Super Smash 2026-27"
+          ],
+          [
+            "Wed, 30 Dec, 2026, 8:50 am",
+            "Otago vs Wellington",
+            "T20",
+            "Alexandra",
+            "Super Smash 2026-27"
+          ],
+          [
+            "Wed, 30 Dec, 2026, 10:15 am",
+            "Northern Districts vs Central Stags",
+            "T20",
+            "Hamilton",
+            "Super Smash 2026-27"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Baroda vs Andhra (Group A, ODI): Andhra won by 9 wkts — BRD: 145/10 (32.3 ov) | AP: 146/1 (10.6 ov)",
+          "Tamil Nadu vs Baroda (Group A, ODI): Baroda won by 5 wkts — TN: 237/8 (49.6 ov) | BRD: 239/5 (26.6 ov)",
+          "Madhya Pradesh vs Railways (Group A, ODI): Railways won by 5 wkts — MP: 323/6 (49.6 ov) | RLYS: 324/5 (49.1 ov)",
+          "Gujarat vs Mumbai (Group B, ODI): Gujarat won by 135 runs — GUJ: 346/9 (49.6 ov) | MUM: 211/10 (36.3 ov)",
+          "Chhattisgarh vs Rajasthan (Group C, ODI): Match tied  -  Rajasthan won the Super over  — CG: 236/10 (46.6 ov) | RAJ: 236/10 (49.5 ov)",
+          "Vidarbha vs Bihar (Group A, ODI): Vidarbha won by 167 runs — VID: 369/7 (49.6 ov) | BIH: 202/10 (46.1 ov)",
+          "Saurashtra vs Haryana (Group B, ODI): Saurashtra won by 101 runs — SAUR: 289/8 (49.6 ov) | HAR: 188/10 (39.4 ov)",
+          "Jammu and Kashmir vs Services (Group B, ODI): Jammu and Kashmir won by 130 runs — JK: 368/10 (49.6 ov) | SER: 238/10 (40.1 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Stokesian Sonny shows he can handle the heat",
+          "Smith keeps Australia afloat against New Zealand - third Test scorecard",
+          "Brilliant Bedingham leaves England needing history",
+          "England call up spinner Leach for third Test",
+          "Captain's dream Atkinson a true all-rounder - Agnew"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-29-brilliant-bedingham-leaves-england-needing-history",
+    "title": "Brilliant Bedingham leaves England needing history | Cricket News",
+    "description": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+    "excerpt": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Brilliant Bedingham leaves England needing history",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Brilliant Bedingham leaves England needing history. England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-29-smith-keeps-australia-afloat-against-new-zealand-t",
+    "title": "Smith keeps Australia afloat against New Zealand - third Test scorecard | Cricket News",
+    "description": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+    "excerpt": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Smith keeps Australia afloat against New Zealand - third Test scorecard",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Smith keeps Australia afloat against New Zealand - third Test scorecard. Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-29-stokesian-sonny-shows-he-can-handle-the-heat",
+    "title": "Stokesian Sonny shows he can handle the heat | Cricket News",
+    "description": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+    "excerpt": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Stokesian Sonny shows he can handle the heat",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Stokesian Sonny shows he can handle the heat. As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-29-which-england-player-has-had-the-most-test-team-ma",
+    "title": "Which England player has had the most Test team-mates? | Cricket News",
+    "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Which England player has had the most Test team-mates?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Which England player has had the most Test team-mates?. BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "p",
+        "text": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-brd-vs-ap-2026-12-29",
+    "title": "Andhra won by 9 wkts | Group A Cricket News",
+    "description": "Baroda vs Andhra result: Andhra won by 9 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Andhra won by 9 wkts — BRD: 145/10 (32.3 ov) | AP: 146/1 (10.6 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Baroda vs Andhra result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Baroda vs Andhra cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Baroda vs Andhra (Group A, ODI) — Andhra won by 9 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Baroda",
+            "145/10 (32.3 ov)"
+          ],
+          [
+            "Andhra",
+            "146/1 (10.6 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Andhra won by 9 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Andhra chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-mp-vs-rlys-2026-12-27",
+    "title": "Railways won by 5 wkts | Group A Cricket News",
+    "description": "Madhya Pradesh vs Railways result: Railways won by 5 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Railways won by 5 wkts — MP: 323/6 (49.6 ov) | RLYS: 324/5 (49.1 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Madhya Pradesh vs Railways result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Madhya Pradesh vs Railways cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Madhya Pradesh vs Railways (Group A, ODI) — Railways won by 5 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Madhya Pradesh",
+            "323/6 (49.6 ov)"
+          ],
+          [
+            "Railways",
+            "324/5 (49.1 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Railways won by 5 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Railways chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Upendra Yadav delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-tn-vs-brd-2026-12-27",
+    "title": "Baroda won by 5 wkts | Group A Cricket News",
+    "description": "Tamil Nadu vs Baroda result: Baroda won by 5 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Baroda won by 5 wkts — TN: 237/8 (49.6 ov) | BRD: 239/5 (26.6 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Tamil Nadu vs Baroda result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Tamil Nadu vs Baroda cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Tamil Nadu vs Baroda (Group A, ODI) — Baroda won by 5 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Tamil Nadu",
+            "237/8 (49.6 ov)"
+          ],
+          [
+            "Baroda",
+            "239/5 (26.6 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Baroda won by 5 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Tamil Nadu chose batting."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Shivalik Sharma delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-idnw-vs-phiw-2026-12-30",
+    "title": "Indonesia Women vs Philippines Women Preview — Pitch, Weather & Lineup | 3rd T20I",
+    "description": "Indonesia Women vs Philippines Women preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Wed, 30 Dec, 2026, 7:00 am.",
+    "excerpt": "Indonesia Women vs Philippines Women — pitch: Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Light drizzle · High 29°C / Low 27°C · Rain: 0.6 mm · Wind: up to 29 km/h. Light…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Indonesia Women vs Philippines Women",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Indonesia Women vs Philippines Women cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Indonesia Women face Philippines Women in 3rd T20I (T20) on Wed, 30 Dec, 2026, 7:00 am at Udayana Cricket Ground Bali. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Indonesia Women vs Philippines Women"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Philippines Women tour of Indonesia, 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Wed, 30 Dec, 2026, 7:00 am"
+          ],
+          [
+            "Venue",
+            "Udayana Cricket Ground Bali"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 30, 01:30 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 160–180 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 29°C / Low 27°C · Rain: 0.6 mm · Wind: up to 29 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-mls-vs-hbh-2026-12-29",
+    "title": "Melbourne Stars vs Hobart Hurricanes Preview — Pitch, Weather & Lineup | 16th Match",
+    "description": "Melbourne Stars vs Hobart Hurricanes preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Tue, 29 Dec, 2026, 1:45 pm.",
+    "excerpt": "Melbourne Stars vs Hobart Hurricanes — pitch: Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Light drizzle · High 32°C / Low 15°C · Rain: 0.1 mm · Wind: up to 29 km/h. Light…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Melbourne Stars vs Hobart Hurricanes",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Melbourne Stars vs Hobart Hurricanes cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Melbourne Stars face Hobart Hurricanes in 16th Match (T20) on Tue, 29 Dec, 2026, 1:45 pm at Bellerive Oval Hobart. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Melbourne Stars vs Hobart Hurricanes"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Tue, 29 Dec, 2026, 1:45 pm"
+          ],
+          [
+            "Venue",
+            "Bellerive Oval Hobart"
+          ],
+          [
+            "Status",
+            "Hobart Hurricanes opt to bowl"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 160–180 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 32°C / Low 15°C · Rain: 0.1 mm · Wind: up to 29 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-rsaw-vs-indw-2026-12-29",
+    "title": "South Africa Women vs India Women Preview — Pitch, Weather & Lineup | 2nd T20I",
+    "description": "South Africa Women vs India Women preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Tue, 29 Dec, 2026, 9:30 pm.",
+    "excerpt": "South Africa Women vs India Women — pitch: Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Drizzle · High 28°C / Low 19°C · Rain: 2.4 mm · Wind: up to 21 km/h. Light rain …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "South Africa Women vs India Women",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "South Africa Women vs India Women cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: South Africa Women face India Women in 2nd T20I (T20) on Tue, 29 Dec, 2026, 9:30 pm at Senwes Park Potchefstroom. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "South Africa Women vs India Women"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "India Women tour of South Africa, 2026"
+          ],
+          [
+            "Date & Time (IST)",
+            "Tue, 29 Dec, 2026, 9:30 pm"
+          ],
+          [
+            "Venue",
+            "Senwes Park Potchefstroom"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 29, 16:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 160–180 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Drizzle · High 28°C / Low 19°C · Rain: 2.4 mm · Wind: up to 21 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-28",
     "title": "Cricket Daily Digest — Monday, 28 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 20+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
