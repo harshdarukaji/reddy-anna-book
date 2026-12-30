@@ -1,0 +1,92 @@
+{
+  "slug": "cricket-result-bih-vs-rlys-2026-12-29",
+  "title": "Railways won by 9 wkts | Group A Cricket News",
+  "description": "Bihar vs Railways result: Railways won by 9 wkts. Scores, player of the match, and pitch report.",
+  "excerpt": "Railways won by 9 wkts — BIH: 250/9 (49.6 ov) | RLYS: 254/1 (45.5 ov)",
+  "keywords": [
+    "cricket news",
+    "cricket match preview",
+    "pitch report",
+    "weather report",
+    "cricket lineup",
+    "live cricket betting",
+    "reddy anna cricket",
+    "Bihar vs Railways result",
+    "who won",
+    "cricket scorecard"
+  ],
+  "category": "Cricket News",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readingTime": 4,
+  "source": "Cricbuzz",
+  "image": "/images/blog/cricket-hero.jpg",
+  "imageAlt": "Bihar vs Railways cricket match result",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Match result: Bihar vs Railways (Group A, ODI) — Railways won by 9 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+    },
+    {
+      "type": "h2",
+      "text": "Final Result",
+      "id": "final-result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Team",
+        "Score"
+      ],
+      "rows": [
+        [
+          "Bihar",
+          "250/9 (49.6 ov)"
+        ],
+        [
+          "Railways",
+          "254/1 (45.5 ov)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winner: Railways won by 9 wkts."
+    },
+    {
+      "type": "p",
+      "text": "Toss: Railways chose bowling."
+    },
+    {
+      "type": "h2",
+      "text": "Player of the Match",
+      "id": "player-of-match"
+    },
+    {
+      "type": "p",
+      "text": "Jayant Lakhan delivered a match-winning performance."
+    },
+    {
+      "type": "h2",
+      "text": "Pitch Summary",
+      "id": "pitch-summary"
+    },
+    {
+      "type": "p",
+      "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+    },
+    {
+      "type": "h2",
+      "text": "Bet on Cricket with Reddy Anna Book",
+      "id": "bet-with-reddy-anna"
+    },
+    {
+      "type": "p",
+      "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+    },
+    {
+      "type": "cta",
+      "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+    }
+  ]
+}
