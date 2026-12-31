@@ -3,6 +3,817 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2026-12-31",
+    "title": "Cricket Daily Digest — Thursday, 31 December 2026 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 2+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Thursday, 31 December 2026.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2026-12-31 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Thursday, 31 December 2026 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Thu, 31 Dec, 2026, 1:45 pm",
+            "Adelaide Strikers vs Melbourne Stars",
+            "T20",
+            "Adelaide",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Fri, 1 Jan, 2027, 10:30 am",
+            "Melbourne Renegades vs Sydney Sixers",
+            "T20",
+            "Melbourne",
+            "Big Bash League 2026-27"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Uttarakhand vs Madhya Pradesh (Group A, ODI): Madhya Pradesh won by 7 wkts — UTK: 272/9 (49.6 ov) | MP: 276/3 (47.4 ov)",
+          "Tamil Nadu vs Vidarbha (Group A, ODI): Vidarbha won by 5 wkts — TN: 309/8 (49.6 ov) | VID: 313/5 (48.4 ov)",
+          "Jammu and Kashmir vs Jharkhand (Group B, ODI): Jharkhand won by 2 wkts — JK: 249/10 (48.5 ov) | JHKD: 252/8 (48.5 ov)",
+          "Maharashtra vs Delhi (Group C, ODI): Maharashtra won by 27 runs — MAH: 325/9 (49.6 ov) | DEL: 298/10 (47.5 ov)",
+          "Baroda vs Andhra (Group A, ODI): Andhra won by 9 wkts — BRD: 145/10 (32.3 ov) | AP: 146/1 (10.6 ov)",
+          "Gujarat vs Services (Group B, ODI): Gujarat won by 169 runs — GUJ: 346/7 (49.6 ov) | SER: 177/9 (49.6 ov)",
+          "Hyderabad vs Saurashtra (Group B, ODI): Hyderabad won by 55 runs — HYD: 335/9 (49.6 ov) | SAUR: 280/7 (49.6 ov)",
+          "Punjab vs Rajasthan (Group C, ODI): Rajasthan won by 7 wkts — PUN: 264/8 (49.6 ov) | RAJ: 265/3 (42.1 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tribe could have lost some sight in right eye without Christmas operation",
+          "England to discuss moving Root & Brook up order",
+          "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+          "'We'll see if I come back' - Smith casts doubt on MCG return",
+          "Fleming 'learning a lot' from 'different' Brook"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-31-england-to-discuss-moving-root-brook-up-order",
+    "title": "England to discuss moving Root & Brook up order | Cricket News",
+    "description": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+    "excerpt": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: England to discuss moving Root & Brook up order",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: England to discuss moving Root & Brook up order. England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-31-fleming-is-a-coach-not-a-magician-he-needs-time-to",
+    "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven | Cricket News",
+    "description": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify i",
+    "excerpt": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify i",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Fleming is a coach, not a magician - he needs time to fix England's top seven",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Fleming is a coach, not a magician - he needs time to fix England's top seven. There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-31-tribe-could-have-lost-some-sight-in-right-eye-with",
+    "title": "Tribe could have lost some sight in right eye without Christmas operation | Cricket News",
+    "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+    "excerpt": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Tribe could have lost some sight in right eye without Christmas operation",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Tribe could have lost some sight in right eye without Christmas operation. England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2026-12-31-which-england-player-has-had-the-most-test-team-ma",
+    "title": "Which England player has had the most Test team-mates? | Cricket News",
+    "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Which England player has had the most Test team-mates?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Which England player has had the most Test team-mates?. BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "p",
+        "text": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-jk-vs-jhkd-2026-12-29",
+    "title": "Jharkhand won by 2 wkts | Group B Cricket News",
+    "description": "Jammu and Kashmir vs Jharkhand result: Jharkhand won by 2 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Jharkhand won by 2 wkts — JK: 249/10 (48.5 ov) | JHKD: 252/8 (48.5 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Jammu and Kashmir vs Jharkhand result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Jammu and Kashmir vs Jharkhand cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Jammu and Kashmir vs Jharkhand (Group B, ODI) — Jharkhand won by 2 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Jammu and Kashmir",
+            "249/10 (48.5 ov)"
+          ],
+          [
+            "Jharkhand",
+            "252/8 (48.5 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Jharkhand won by 2 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Jammu and Kashmir chose batting."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Pratyush Kumar delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-tn-vs-vid-2026-12-29",
+    "title": "Vidarbha won by 5 wkts | Group A Cricket News",
+    "description": "Tamil Nadu vs Vidarbha result: Vidarbha won by 5 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Vidarbha won by 5 wkts — TN: 309/8 (49.6 ov) | VID: 313/5 (48.4 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Tamil Nadu vs Vidarbha result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Tamil Nadu vs Vidarbha cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Tamil Nadu vs Vidarbha (Group A, ODI) — Vidarbha won by 5 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Tamil Nadu",
+            "309/8 (49.6 ov)"
+          ],
+          [
+            "Vidarbha",
+            "313/5 (48.4 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Vidarbha won by 5 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Vidarbha chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Yash Rathod delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-result-utk-vs-mp-2026-12-29",
+    "title": "Madhya Pradesh won by 7 wkts | Group A Cricket News",
+    "description": "Uttarakhand vs Madhya Pradesh result: Madhya Pradesh won by 7 wkts. Scores, player of the match, and pitch report.",
+    "excerpt": "Madhya Pradesh won by 7 wkts — UTK: 272/9 (49.6 ov) | MP: 276/3 (47.4 ov)",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Uttarakhand vs Madhya Pradesh result",
+      "who won",
+      "cricket scorecard"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 4,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Uttarakhand vs Madhya Pradesh cricket match result",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match result: Uttarakhand vs Madhya Pradesh (Group A, ODI) — Madhya Pradesh won by 7 wkts. Full scorecard summary and player highlights from Reddy Anna Book cricket news."
+      },
+      {
+        "type": "h2",
+        "text": "Final Result",
+        "id": "final-result"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Uttarakhand",
+            "272/9 (49.6 ov)"
+          ],
+          [
+            "Madhya Pradesh",
+            "276/3 (47.4 ov)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Winner: Madhya Pradesh won by 7 wkts."
+      },
+      {
+        "type": "p",
+        "text": "Toss: Madhya Pradesh chose bowling."
+      },
+      {
+        "type": "h2",
+        "text": "Player of the Match",
+        "id": "player-of-match"
+      },
+      {
+        "type": "p",
+        "text": "Saksham Purohit delivered a match-winning performance."
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Summary",
+        "id": "pitch-summary"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-ads-vs-mls-2026-12-31",
+    "title": "Adelaide Strikers vs Melbourne Stars Preview — Pitch, Weather & Lineup | 18th Match",
+    "description": "Adelaide Strikers vs Melbourne Stars preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Thu, 31 Dec, 2026, 1:45 pm.",
+    "excerpt": "Adelaide Strikers vs Melbourne Stars — pitch: Pace and bounce typical of Australian wickets; good carry for fast bowlers.… Weather: Light drizzle · High 19°C / Low 13°C · Rain: 0.9 mm · Wind: up to 21 km/h. Light…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Adelaide Strikers vs Melbourne Stars",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Adelaide Strikers vs Melbourne Stars cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Adelaide Strikers face Melbourne Stars in 18th Match (T20) on Thu, 31 Dec, 2026, 1:45 pm at Adelaide Oval Adelaide. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Adelaide Strikers vs Melbourne Stars"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Thu, 31 Dec, 2026, 1:45 pm"
+          ],
+          [
+            "Venue",
+            "Adelaide Oval Adelaide"
+          ],
+          [
+            "Status",
+            "Match starts at Dec 31, 08:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Pace and bounce typical of Australian wickets; good carry for fast bowlers."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 260–290 (ODI)."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 19°C / Low 13°C · Rain: 0.9 mm · Wind: up to 21 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-mlr-vs-sys-2027-01-01",
+    "title": "Melbourne Renegades vs Sydney Sixers Preview — Pitch, Weather & Lineup | 19th Match",
+    "description": "Melbourne Renegades vs Sydney Sixers preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Fri, 1 Jan, 2027, 10:30 am.",
+    "excerpt": "Melbourne Renegades vs Sydney Sixers — pitch: Pace and bounce typical of Australian wickets; good carry for fast bowlers.… Weather: Overcast · High 20°C / Low 12°C · Rain: 0 mm · Wind: up to 17 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Melbourne Renegades vs Sydney Sixers",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Melbourne Renegades vs Sydney Sixers cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Melbourne Renegades face Sydney Sixers in 19th Match (T20) on Fri, 1 Jan, 2027, 10:30 am at Melbourne Cricket Ground Melbourne. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Melbourne Renegades vs Sydney Sixers"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Fri, 1 Jan, 2027, 10:30 am"
+          ],
+          [
+            "Venue",
+            "Melbourne Cricket Ground Melbourne"
+          ],
+          [
+            "Status",
+            "Match starts at Jan 01, 05:00 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Pace and bounce typical of Australian wickets; good carry for fast bowlers."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 260–290 (ODI)."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 20°C / Low 12°C · Rain: 0 mm · Wind: up to 17 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-30",
     "title": "Cricket Daily Digest — Wednesday, 30 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 5+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
