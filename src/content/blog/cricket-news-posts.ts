@@ -3,6 +3,795 @@ import type { BlogPost } from "./types";
 /** Auto-generated cricket news — run `npm run news:fetch` */
 export const cricketNewsPosts: BlogPost[] = [
   {
+    "slug": "cricket-daily-digest-2027-01-01",
+    "title": "Cricket Daily Digest — Friday, 1 January 2027 | Match Previews & Results",
+    "description": "Daily cricket digest: upcoming 6+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
+    "excerpt": "Upcoming fixtures, latest results, pitch reports, weather, and squad news for Friday, 1 January 2027.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket daily digest",
+      "upcoming cricket matches",
+      "cricket results today"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 7,
+    "source": "Cricbuzz + BBC Sport",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket daily digest 2027-01-01 — match previews and results",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Your complete cricket briefing for Friday, 1 January 2027 — upcoming fixtures between top teams, latest match results, pitch and weather reports, squad updates, and record-breaking performances. Updated daily on Reddy Anna Book."
+      },
+      {
+        "type": "h2",
+        "text": "Upcoming Cricket Matches",
+        "id": "upcoming-matches"
+      },
+      {
+        "type": "p",
+        "text": "Fixtures scheduled in the coming days across international and league cricket:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date (IST)",
+          "Match",
+          "Format",
+          "Venue",
+          "Series"
+        ],
+        "rows": [
+          [
+            "Sat, 2 Jan, 2027, 9:00 am",
+            "Vidarbha vs Chhattisgarh",
+            "ODI",
+            "Visakhapatnam",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Sat, 2 Jan, 2027, 9:00 am",
+            "Mumbai vs Uttar Pradesh",
+            "ODI",
+            "Vizianagaram, Andhra Pradesh",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Fri, 1 Jan, 2027, 1:45 pm",
+            "Brisbane Heat vs Hobart Hurricanes",
+            "T20",
+            "Brisbane",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Sat, 2 Jan, 2027, 8:15 am",
+            "Central Stags vs Canterbury",
+            "T20",
+            "New Plymouth",
+            "Super Smash 2026-27"
+          ],
+          [
+            "Sat, 2 Jan, 2027, 8:15 am",
+            "Northern Districts vs Auckland",
+            "T20",
+            "Hamilton",
+            "Super Smash 2026-27"
+          ],
+          [
+            "Sat, 2 Jan, 2027, 8:45 am",
+            "Wellington vs Otago",
+            "T20",
+            "Wellington",
+            "Super Smash 2026-27"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Latest Match Results — Who Won?",
+        "id": "latest-results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Uttarakhand vs Madhya Pradesh (Group A, ODI): Madhya Pradesh won by 7 wkts — UTK: 272/9 (49.6 ov) | MP: 276/3 (47.4 ov)",
+          "Tamil Nadu vs Vidarbha (Group A, ODI): Vidarbha won by 5 wkts — TN: 309/8 (49.6 ov) | VID: 313/5 (48.4 ov)",
+          "Jammu and Kashmir vs Jharkhand (Group B, ODI): Jharkhand won by 2 wkts — JK: 249/10 (48.5 ov) | JHKD: 252/8 (48.5 ov)",
+          "Maharashtra vs Delhi (Group C, ODI): Maharashtra won by 27 runs — MAH: 325/9 (49.6 ov) | DEL: 298/10 (47.5 ov)",
+          "Baroda vs Andhra (Group A, ODI): Andhra won by 9 wkts — BRD: 145/10 (32.3 ov) | AP: 146/1 (10.6 ov)",
+          "Gujarat vs Services (Group B, ODI): Gujarat won by 169 runs — GUJ: 346/7 (49.6 ov) | SER: 177/9 (49.6 ov)",
+          "Hyderabad vs Saurashtra (Group B, ODI): Hyderabad won by 55 runs — HYD: 335/9 (49.6 ov) | SAUR: 280/7 (49.6 ov)",
+          "Punjab vs Rajasthan (Group C, ODI): Rajasthan won by 7 wkts — PUN: 264/8 (49.6 ov) | RAJ: 265/3 (42.1 ov)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Record-Breaking Performances",
+        "id": "records"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which England player has had the most Test team-mates? — BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test ca"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Top Cricket Headlines",
+        "id": "headlines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tribe could have lost some sight in right eye without Christmas operation",
+          "Melbourne Renegades v Sydney Sixers - Big Bash scorecard",
+          "Dropped spinner Lyon in Australia plans for India",
+          "England to discuss moving Root & Brook up order",
+          "Stokes leads way as Strikers beat Stars - Big Bash scorecard"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2027-01-01-dropped-spinner-lyon-in-australia-plans-for-india",
+    "title": "Dropped spinner Lyon in Australia plans for India | Cricket News",
+    "description": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
+    "excerpt": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Dropped spinner Lyon in Australia plans for India",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Dropped spinner Lyon in Australia plans for India. Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2027-01-01-melbourne-renegades-v-sydney-sixers-big-bash-score",
+    "title": "Melbourne Renegades v Sydney Sixers - Big Bash scorecard | Cricket News",
+    "description": "Latest scorecard as Melbourne Renegades face Sydney Sixers in the Big Bash League.",
+    "excerpt": "Latest scorecard as Melbourne Renegades face Sydney Sixers in the Big Bash League.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Melbourne Renegades v Sydney Sixers - Big Bash scorecard",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Melbourne Renegades v Sydney Sixers - Big Bash scorecard. Latest scorecard as Melbourne Renegades face Sydney Sixers in the Big Bash League."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2027-01-01-tribe-could-have-lost-some-sight-in-right-eye-with",
+    "title": "Tribe could have lost some sight in right eye without Christmas operation | Cricket News",
+    "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+    "excerpt": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket updates"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/cricket-news.jpg",
+    "imageAlt": "Cricket news: Tribe could have lost some sight in right eye without Christmas operation",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cricket update: Tribe could have lost some sight in right eye without Christmas operation. England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "cricket-news-2027-01-01-which-england-player-has-had-the-most-test-team-ma",
+    "title": "Which England player has had the most Test team-mates? | Cricket News",
+    "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "cricket records",
+      "cricket milestones"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 3,
+    "source": "BBC Sport Cricket RSS",
+    "externalUrl": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&amp;at_campaign=rss",
+    "image": "/images/blog/ipl-cricket.jpg",
+    "imageAlt": "Cricket record: Which England player has had the most Test team-mates?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Record-breaking cricket news: Which England player has had the most Test team-mates?. BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "p",
+        "text": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers"
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters for Bettors",
+        "id": "betting-angle"
+      },
+      {
+        "type": "p",
+        "text": "Record performances often shift team momentum and player markets. Track form on Reddy Anna Book before placing session and match bets."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-brh-vs-hbh-2027-01-01",
+    "title": "Brisbane Heat vs Hobart Hurricanes Preview — Pitch, Weather & Lineup | 20th Match",
+    "description": "Brisbane Heat vs Hobart Hurricanes preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Fri, 1 Jan, 2027, 1:45 pm.",
+    "excerpt": "Brisbane Heat vs Hobart Hurricanes — pitch: Pace and bounce typical of Australian wickets; good carry for fast bowlers.… Weather: Drizzle · High 33°C / Low 22°C · Rain: 1 mm · Wind: up to 20 km/h. Light rain po…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Brisbane Heat vs Hobart Hurricanes",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Brisbane Heat vs Hobart Hurricanes cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Brisbane Heat face Hobart Hurricanes in 20th Match (T20) on Fri, 1 Jan, 2027, 1:45 pm at The Gabba Brisbane. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Brisbane Heat vs Hobart Hurricanes"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Big Bash League 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Fri, 1 Jan, 2027, 1:45 pm"
+          ],
+          [
+            "Venue",
+            "The Gabba Brisbane"
+          ],
+          [
+            "Status",
+            "Match starts at Jan 01, 08:15 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Pace and bounce typical of Australian wickets; good carry for fast bowlers."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 260–290 (ODI)."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Drizzle · High 33°C / Low 22°C · Rain: 1 mm · Wind: up to 20 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-cen-vs-cntbry-2027-01-02",
+    "title": "Central Stags vs Canterbury Preview — Pitch, Weather & Lineup | 7th Match",
+    "description": "Central Stags vs Canterbury preview with pitch report, weather forecast, probable lineups, and betting insights for T20 on Sat, 2 Jan, 2027, 8:15 am.",
+    "excerpt": "Central Stags vs Canterbury — pitch: Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Thunderstorm · High 21°C / Low 18°C · Rain: 54.2 mm · Wind: up to 38 km/h. Rain …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Central Stags vs Canterbury",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Central Stags vs Canterbury cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Central Stags face Canterbury in 7th Match (T20) on Sat, 2 Jan, 2027, 8:15 am at Pukekura Park New Plymouth. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Central Stags vs Canterbury"
+          ],
+          [
+            "Format",
+            "T20"
+          ],
+          [
+            "Series",
+            "Super Smash 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sat, 2 Jan, 2027, 8:15 am"
+          ],
+          [
+            "Venue",
+            "Pukekura Park New Plymouth"
+          ],
+          [
+            "Status",
+            "Match starts at Jan 02, 02:45 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard T20 surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 160–180 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Thunderstorm · High 21°C / Low 18°C · Rain: 54.2 mm · Wind: up to 38 km/h. Rain likely — DLS may apply; favour bowlers who hit the deck and teams with depth."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-mum-vs-up-2027-01-02",
+    "title": "Mumbai vs Uttar Pradesh Preview — Pitch, Weather & Lineup | 2nd Quarter-Final (B1 v D2)",
+    "description": "Mumbai vs Uttar Pradesh preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Sat, 2 Jan, 2027, 9:00 am.",
+    "excerpt": "Mumbai vs Uttar Pradesh — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Overcast · High 29°C / Low 20°C · Rain: 0 mm · Wind: up to 15 km/h. Cloud cover …",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Mumbai vs Uttar Pradesh",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Mumbai vs Uttar Pradesh cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Mumbai face Uttar Pradesh in 2nd Quarter-Final (B1 v D2) (ODI) on Sat, 2 Jan, 2027, 9:00 am at Dr PVG Raju ACA Sports Complex Vizianagaram, Andhra Pradesh. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Mumbai vs Uttar Pradesh"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sat, 2 Jan, 2027, 9:00 am"
+          ],
+          [
+            "Venue",
+            "Dr PVG Raju ACA Sports Complex Vizianagaram, Andhra Pradesh"
+          ],
+          [
+            "Status",
+            "Match starts at Jan 02, 03:30 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Overcast · High 29°C / Low 20°C · Rain: 0 mm · Wind: up to 15 km/h. Cloud cover expected — seamers may get movement with the new ball."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
+    "slug": "match-preview-vid-vs-cg-2027-01-02",
+    "title": "Vidarbha vs Chhattisgarh Preview — Pitch, Weather & Lineup | 1st Quarter-Final (A1 v C2)",
+    "description": "Vidarbha vs Chhattisgarh preview with pitch report, weather forecast, probable lineups, and betting insights for ODI on Sat, 2 Jan, 2027, 9:00 am.",
+    "excerpt": "Vidarbha vs Chhattisgarh — pitch: Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and d… Weather: Light drizzle · High 27°C / Low 21°C · Rain: 0.2 mm · Wind: up to 17 km/h. Light…",
+    "keywords": [
+      "cricket news",
+      "cricket match preview",
+      "pitch report",
+      "weather report",
+      "cricket lineup",
+      "live cricket betting",
+      "reddy anna cricket",
+      "Vidarbha vs Chhattisgarh",
+      "pitch report",
+      "weather forecast"
+    ],
+    "category": "Cricket News",
+    "publishedAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "readingTime": 7,
+    "source": "Cricbuzz",
+    "image": "/images/blog/cricket-hero.jpg",
+    "imageAlt": "Vidarbha vs Chhattisgarh cricket match preview — pitch and weather report",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Match preview: Vidarbha face Chhattisgarh in 1st Quarter-Final (A1 v C2) (ODI) on Sat, 2 Jan, 2027, 9:00 am at ACA-VDCA Cricket Stadium Visakhapatnam. Full pitch report, weather forecast, and squad details below."
+      },
+      {
+        "type": "h2",
+        "text": "Match Details",
+        "id": "match-details"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Detail",
+          "Info"
+        ],
+        "rows": [
+          [
+            "Teams",
+            "Vidarbha vs Chhattisgarh"
+          ],
+          [
+            "Format",
+            "ODI"
+          ],
+          [
+            "Series",
+            "Vijay Hazare Trophy Elite 2026-27"
+          ],
+          [
+            "Date & Time (IST)",
+            "Sat, 2 Jan, 2027, 9:00 am"
+          ],
+          [
+            "Venue",
+            "ACA-VDCA Cricket Stadium Visakhapatnam"
+          ],
+          [
+            "Status",
+            "Match starts at Jan 02, 03:30 GMT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pitch Report",
+        "id": "pitch-report"
+      },
+      {
+        "type": "p",
+        "text": "Standard ODI surface expected. Conditions will be clearer at the toss — monitor team selection and dew factor for night games."
+      },
+      {
+        "type": "p",
+        "text": "Expected par score: 250–290 runs par score."
+      },
+      {
+        "type": "h2",
+        "text": "Weather Report",
+        "id": "weather-report"
+      },
+      {
+        "type": "p",
+        "text": "Light drizzle · High 27°C / Low 21°C · Rain: 0.2 mm · Wind: up to 17 km/h. Light rain possible — overcast conditions could assist swing bowling early."
+      },
+      {
+        "type": "h2",
+        "text": "Team Lineups & Squads",
+        "id": "lineups"
+      },
+      {
+        "type": "p",
+        "text": "International playing XI is announced at the toss. Check back on match day for confirmed line-ups."
+      },
+      {
+        "type": "h2",
+        "text": "Bet on Cricket with Reddy Anna Book",
+        "id": "bet-with-reddy-anna"
+      },
+      {
+        "type": "p",
+        "text": "Use pitch reports, weather updates, and team news to make smarter cricket bets on Reddy Anna Book. Live odds on IPL, ODIs, Tests, and T20 leagues. New users get ₹5,000 welcome bonus."
+      },
+      {
+        "type": "cta",
+        "text": "Get your Reddy Anna Cricket ID on WhatsApp and bet on live cricket with instant deposits."
+      }
+    ]
+  },
+  {
     "slug": "cricket-daily-digest-2026-12-31",
     "title": "Cricket Daily Digest — Thursday, 31 December 2026 | Match Previews & Results",
     "description": "Daily cricket digest: upcoming 2+ matches, latest results, pitch & weather reports, lineups, and record-breaking player performances.",
